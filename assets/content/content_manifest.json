@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "placementTestFile": "placement_test.json",
+  "levelFiles": [
+    "levels/level_1_pre_a1.json",
+    "levels/level_2_a1.json",
+    "levels/level_3_a1_plus.json"
+  ]
+}

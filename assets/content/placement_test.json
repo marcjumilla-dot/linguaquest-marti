@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "title": "Prueba rápida de nivel",
+  "descriptionEs": "12 preguntas cortas para descubrir tu mejor punto de partida entre Pre-A1, A1 y A1+.",
+  "questions": [
+    {
+      "id": "pt_1",
+      "levelId": "level_1_pre_a1",
+      "cefr": "Pre-A1",
+      "exercise": {
+        "id": "pt_ex_1",
+        "type": "listen_choose",
+        "promptEs": "Escucha y elige la opción correcta",
+        "ttsText": "Hello! My name is Lucas and I am ten years old.",
+        "options": [
+          "Hola, me llamo Lucas y tengo diez años.",
+          "Hola, me llamo Lucas y tengo ocho años.",
+          "Hola, mi hermano Lucas tiene doce años."
+        ],
+        "correctIndex": 0,
+        "hintEs": "'Ten years old' significa diez años."
+      }
+    },
+    {
+      "id": "pt_2",
+      "levelId": "level_1_pre_a1",
+      "cefr": "Pre-A1",
+      "exercise": {
+        "id": "pt_ex_2",
+        "type": "fill_blank",
+        "promptEs": "Completa la frase con la palabra adecuada",
+        "sentenceWithBlank": "I ___ got a blue backpack.",
+        "options": ["have", "is", "are"],
+        "correctIndex": 0,
+        "hintEs": "Con 'I' usamos 'have got' para hablar de lo que tenemos."
+      }
+    },
+    {
+      "id": "pt_3",
+      "levelId": "level_1_pre_a1",
+      "cefr": "Pre-A1",
+      "exercise": {
+        "id": "pt_ex_3",
+        "type": "fill_blank",
+        "promptEs": "Elige la forma correcta",
+        "sentenceWithBlank": "Dolphins ___ swim very fast.",
+        "options": ["can", "is", "has"],
+        "correctIndex": 0,
+        "hintEs": "Usamos 'can' para expresar habilidades (saber/poder hacer algo)."
+      }
+    },
+    {
+      "id": "pt_4",
+      "levelId": "level_1_pre_a1",
+      "cefr": "Pre-A1",
+      "exercise": {
+        "id": "pt_ex_4",
+        "type": "short_reading",
+        "promptEs": "Lee el mensaje y responde",
+        "readingText": "Hi! I am Nora. I live in a small house with my mum, my dad and our orange cat, Milo. Milo loves sleeping on my bed.",
+        "questionEn": "Who is Milo?",
+        "options": [
+          "Nora's orange cat",
+          "Nora's little brother",
+          "Nora's best friend at school"
+        ],
+        "correctIndex": 0,
+        "hintEs": "Busca la palabra 'Milo' en el texto: 'our orange cat, Milo'."
+      }
+    },
+    {
+      "id": "pt_5",
+      "levelId": "level_2_a1",
+      "cefr": "A1",
+      "exercise": {
+        "id": "pt_ex_5",
+        "type": "fill_blank",
+        "promptEs": "Completa la rutina diaria",
+        "sentenceWithBlank": "My sister ___ her teeth every morning.",
+        "options": ["brushes", "brush", "brushing"],
+        "correctIndex": 0,
+        "hintEs": "Con 'my sister' (she) en Present Simple añadimos -es: brushes."
+      }
+    },
+    {
+      "id": "pt_6",
+      "levelId": "level_2_a1",
+      "cefr": "A1",
+      "exercise": {
+        "id": "pt_ex_6",
+        "type": "listen_choose",
+        "promptEs": "Escucha la frase y elige su significado",
+        "ttsText": "We usually have pasta for lunch on Fridays.",
+        "options": [
+          "Normalmente comemos pasta los viernes.",
+          "Nunca comemos pasta los viernes.",
+          "Comimos pasta ayer por la noche."
+        ],
+        "correctIndex": 0,
+        "hintEs": "'Usually' significa normalmente y 'lunch' es el almuerzo."
+      }
+    },
+    {
+      "id": "pt_7",
+      "levelId": "level_2_a1",
+      "cefr": "A1",
+      "exercise": {
+        "id": "pt_ex_7",
+        "type": "fill_blank",
+        "promptEs": "Elige la opción correcta para algo que ocurre ahora mismo",
+        "sentenceWithBlank": "Look! The kids ___ football in the park.",
+        "options": ["are playing", "plays", "played"],
+        "correctIndex": 0,
+        "hintEs": "Con 'Look!' hablamos de lo que ocurre ahora: are + verbo-ing."
+      }
+    },
+    {
+      "id": "pt_8",
+      "levelId": "level_2_a1",
+      "cefr": "A1",
+      "exercise": {
+        "id": "pt_ex_8",
+        "type": "short_reading",
+        "promptEs": "Lee el cartel y responde",
+        "readingText": "City Science Museum. Open Tuesday to Sunday from 10:00 to 18:00. Closed on Mondays. Children under 12 enter for free!",
+        "questionEn": "When is the museum closed?",
+        "options": ["On Mondays", "On Sundays", "On Tuesdays"],
+        "correctIndex": 0,
+        "hintEs": "El cartel dice: 'Closed on Mondays'."
+      }
+    },
+    {
+      "id": "pt_9",
+      "levelId": "level_3_a1_plus",
+      "cefr": "A1+",
+      "exercise": {
+        "id": "pt_ex_9",
+        "type": "fill_blank",
+        "promptEs": "Completa la frase en pasado",
+        "sentenceWithBlank": "Last Saturday, we ___ to the mountains by train.",
+        "options": ["went", "go", "going"],
+        "correctIndex": 0,
+        "hintEs": "'Last Saturday' indica pasado. El pasado irregular de 'go' es 'went'."
+      }
+    },
+    {
+      "id": "pt_10",
+      "levelId": "level_3_a1_plus",
+      "cefr": "A1+",
+      "exercise": {
+        "id": "pt_ex_10",
+        "type": "fill_blank",
+        "promptEs": "Elige la comparación correcta",
+        "sentenceWithBlank": "A cheetah is ___ than a horse.",
+        "options": ["faster", "more fast", "fastest"],
+        "correctIndex": 0,
+        "hintEs": "Para adjetivos cortos como 'fast', el comparativo es 'faster than'."
+      }
+    },
+    {
+      "id": "pt_11",
+      "levelId": "level_3_a1_plus",
+      "cefr": "A1+",
+      "exercise": {
+        "id": "pt_ex_11",
+        "type": "listen_choose",
+        "promptEs": "Escucha y elige la respuesta correcta",
+        "ttsText": "Tomorrow I am going to visit my grandparents because it is my grandad's birthday.",
+        "options": [
+          "Mañana voy a visitar a mis abuelos porque es el cumpleaños de mi abuelo.",
+          "Ayer visité a mis abuelos porque hacía buen tiempo.",
+          "Mañana voy al cine con mis amigos del colegio."
+        ],
+        "correctIndex": 0,
+        "hintEs": "'Am going to visit' expresa un plan para mañana."
+      }
+    },
+    {
+      "id": "pt_12",
+      "levelId": "level_3_a1_plus",
+      "cefr": "A1+",
+      "exercise": {
+        "id": "pt_ex_12",
+        "type": "short_reading",
+        "promptEs": "Lee el diario de viaje y responde",
+        "readingText": "Dear Diary, yesterday we visited a big aquarium. I saw three giant sea turtles and took lots of photos. The sharks were bigger than I expected, but my favourite part was the penguin show.",
+        "questionEn": "What was the writer's favourite part of the visit?",
+        "options": [
+          "The penguin show",
+          "The giant sea turtles",
+          "Taking photos of the sharks"
+        ],
+        "correctIndex": 0,
+        "hintEs": "Lee la última frase: 'my favourite part was the penguin show'."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1026 @@
+{
+  "schemaVersion": 1,
+  "id": "level_1_pre_a1",
+  "cefr": "Pre-A1",
+  "order": 1,
+  "title": "Explorador",
+  "subtitle": "Presentaciones, familia, escuela, casa y animales",
+  "accentColor": "#1F7A6E",
+  "units": [
+    {
+      "id": "l1_u1",
+      "order": 1,
+      "title": "Meet Me & My Family",
+      "titleEs": "Yo y mi familia",
+      "icon": "family",
+      "lessons": [
+        {
+          "id": "l1_u1_les1",
+          "order": 1,
+          "title": "Hello & Introductions",
+          "titleEs": "Saludos y presentaciones",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_name",
+              "word": "name",
+              "translation": "nombre",
+              "exampleEn": "My name is Alex.",
+              "exampleEs": "Mi nombre es Alex."
+            },
+            {
+              "id": "v_l1_years_old",
+              "word": "ten years old",
+              "translation": "diez años",
+              "exampleEn": "I am ten years old.",
+              "exampleEs": "Tengo diez años."
+            },
+            {
+              "id": "v_l1_nice_to_meet",
+              "word": "Nice to meet you",
+              "translation": "Encantado de conocerte",
+              "exampleEn": "Hello! Nice to meet you.",
+              "exampleEs": "¡Hola! Encantado de conocerte."
+            },
+            {
+              "id": "v_l1_from",
+              "word": "from",
+              "translation": "de (origen)",
+              "exampleEn": "I am from Spain.",
+              "exampleEs": "Soy de España."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u1_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige lo que dice",
+              "ttsText": "Hi! My name is Maya and I am ten years old.",
+              "options": [
+                "Hola, me llamo Maya y tengo diez años.",
+                "Hola, me llamo Maya y tengo siete años.",
+                "Hola, mi amiga Maya vive en Londres."
+              ],
+              "correctIndex": 0,
+              "hintEs": "Escucha el número: 'ten' significa diez.",
+              "vocabIds": ["v_l1_name", "v_l1_years_old"]
+            },
+            {
+              "id": "ex_l1_u1_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja cada expresión con su significado",
+              "pairs": [
+                {"left": "My name is", "right": "Me llamo"},
+                {"left": "Nice to meet you", "right": "Encantado de conocerte"},
+                {"left": "I am from Spain", "right": "Soy de España"},
+                {"left": "See you soon", "right": "Hasta pronto"}
+              ],
+              "hintEs": "Toca una expresión en inglés para escucharla antes de emparejarla.",
+              "vocabIds": ["v_l1_name", "v_l1_nice_to_meet", "v_l1_from"]
+            },
+            {
+              "id": "ex_l1_u1_1_3",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Tengo diez años y soy de España.",
+              "wordBank": ["I", "am", "ten", "and", "I", "am", "from", "Spain", "is"],
+              "correctSentence": "I am ten and I am from Spain",
+              "hintEs": "En inglés decimos 'I am ten' (no 'I have ten').",
+              "vocabIds": ["v_l1_years_old", "v_l1_from"]
+            },
+            {
+              "id": "ex_l1_u1_1_4",
+              "type": "fill_blank",
+              "promptEs": "Completa la presentación",
+              "sentenceWithBlank": "Hello! ___ name is Leo.",
+              "translationEs": "¡Hola! Mi nombre es Leo.",
+              "ttsText": "Hello! My name is Leo.",
+              "options": ["My", "I", "Me"],
+              "correctIndex": 0,
+              "hintEs": "Para decir 'mi nombre' usamos 'My name'.",
+              "vocabIds": ["v_l1_name"]
+            },
+            {
+              "id": "ex_l1_u1_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee el mensaje de bienvenida y responde",
+              "readingText": "Hello! My name is Sam. I am ten years old and I am from Dublin. I love football and comic books. Nice to meet you!",
+              "questionEn": "Where is Sam from?",
+              "options": ["Dublin", "Madrid", "Paris"],
+              "correctIndex": 0,
+              "hintEs": "Fíjate en la frase 'I am from Dublin'.",
+              "vocabIds": ["v_l1_from", "v_l1_nice_to_meet"]
+            },
+            {
+              "id": "ex_l1_u1_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "Hello, my name is Alex. Nice to meet you.",
+              "translationEs": "Hola, me llamo Alex. Encantado de conocerte.",
+              "hintEs": "Pronuncia con calma: 'Nais tu mit yu'.",
+              "vocabIds": ["v_l1_name", "v_l1_nice_to_meet"]
+            }
+          ]
+        },
+        {
+          "id": "l1_u1_les2",
+          "order": 2,
+          "title": "My Family Tree",
+          "titleEs": "Mi familia",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_brother",
+              "word": "brother",
+              "translation": "hermano",
+              "exampleEn": "I have got one brother.",
+              "exampleEs": "Tengo un hermano."
+            },
+            {
+              "id": "v_l1_sister",
+              "word": "sister",
+              "translation": "hermana",
+              "exampleEn": "My sister is very funny.",
+              "exampleEs": "Mi hermana es muy divertida."
+            },
+            {
+              "id": "v_l1_grandparents",
+              "word": "grandparents",
+              "translation": "abuelos",
+              "exampleEn": "My grandparents live near the beach.",
+              "exampleEs": "Mis abuelos viven cerca de la playa."
+            },
+            {
+              "id": "v_l1_cousin",
+              "word": "cousin",
+              "translation": "primo / prima",
+              "exampleEn": "My cousin plays chess with me.",
+              "exampleEs": "Mi primo juega al ajedrez conmigo."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u1_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige la respuesta correcta",
+              "ttsText": "I have got a little sister and a tall brother.",
+              "options": [
+                "Tengo una hermana pequeña y un hermano alto.",
+                "Tengo dos hermanas pequeñas.",
+                "Tengo un primo alto y un abuelo."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Little sister' es hermana pequeña; 'tall brother' es hermano alto.",
+              "vocabIds": ["v_l1_sister", "v_l1_brother"]
+            },
+            {
+              "id": "ex_l1_u1_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja a cada miembro de la familia",
+              "pairs": [
+                {"left": "brother", "right": "hermano"},
+                {"left": "sister", "right": "hermana"},
+                {"left": "grandparents", "right": "abuelos"},
+                {"left": "cousin", "right": "primo o prima"}
+              ],
+              "hintEs": "'Cousin' sirve tanto para primo como para prima.",
+              "vocabIds": ["v_l1_brother", "v_l1_sister", "v_l1_grandparents", "v_l1_cousin"]
+            },
+            {
+              "id": "ex_l1_u1_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase con la forma correcta",
+              "sentenceWithBlank": "She ___ got two cousins in Valencia.",
+              "translationEs": "Ella tiene dos primos en Valencia.",
+              "ttsText": "She has got two cousins in Valencia.",
+              "options": ["has", "have", "am"],
+              "correctIndex": 0,
+              "hintEs": "Con 'he', 'she' e 'it' usamos 'has got'.",
+              "vocabIds": ["v_l1_cousin"]
+            },
+            {
+              "id": "ex_l1_u1_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Ordena las palabras para formar la frase",
+              "translationEs": "Mis abuelos son muy amables.",
+              "wordBank": ["My", "grandparents", "are", "very", "kind", "is"],
+              "correctSentence": "My grandparents are very kind",
+              "hintEs": "'Grandparents' es plural, así que usamos 'are'.",
+              "vocabIds": ["v_l1_grandparents"]
+            },
+            {
+              "id": "ex_l1_u1_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee sobre la familia de Emma y responde",
+              "readingText": "Emma has got a big family. She lives with her mum, her dad and her twin brothers, Max and Tom. On Sundays, they visit their grandparents.",
+              "questionEn": "Who are Max and Tom?",
+              "options": [
+                "Emma's twin brothers",
+                "Emma's grandparents",
+                "Emma's cousins"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'Max and Tom' en la segunda frase.",
+              "vocabIds": ["v_l1_brother", "v_l1_grandparents"]
+            },
+            {
+              "id": "ex_l1_u1_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y repite la frase",
+              "targetPhrase": "I have got a funny sister and a nice cousin.",
+              "translationEs": "Tengo una hermana divertida y un primo simpático.",
+              "hintEs": "'Cousin' se pronuncia parecido a 'casin'.",
+              "vocabIds": ["v_l1_sister", "v_l1_cousin"]
+            }
+          ]
+        },
+        {
+          "id": "l1_u1_les3",
+          "order": 3,
+          "title": "Numbers & Colours Around Us",
+          "titleEs": "Números y colores",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_twenty",
+              "word": "twenty",
+              "translation": "veinte",
+              "exampleEn": "There are twenty books on the shelf.",
+              "exampleEs": "Hay veinte libros en la estantería."
+            },
+            {
+              "id": "v_l1_purple",
+              "word": "purple",
+              "translation": "morado",
+              "exampleEn": "My bike is purple and silver.",
+              "exampleEs": "Mi bicicleta es morada y plateada."
+            },
+            {
+              "id": "v_l1_favourite",
+              "word": "favourite",
+              "translation": "favorito",
+              "exampleEn": "Green is my favourite colour.",
+              "exampleEs": "El verde es mi color favorito."
+            },
+            {
+              "id": "v_l1_twelve",
+              "word": "twelve",
+              "translation": "doce",
+              "exampleEn": "There are twelve pencils in the box.",
+              "exampleEs": "Hay doce lápices en la caja."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u1_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige la opción correcta",
+              "ttsText": "There are twelve blue marbles and twenty red cards.",
+              "options": [
+                "Hay doce canicas azules y veinte cartas rojas.",
+                "Hay veinte canicas azules y doce cartas rojas.",
+                "Hay diez canicas verdes y doce cartas amarillas."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Twelve' es 12 y 'twenty' es 20.",
+              "vocabIds": ["v_l1_twelve", "v_l1_twenty"]
+            },
+            {
+              "id": "ex_l1_u1_3_2",
+              "type": "match_pairs",
+              "promptEs": "Conecta cada número o color",
+              "pairs": [
+                {"left": "twelve", "right": "doce"},
+                {"left": "twenty", "right": "veinte"},
+                {"left": "purple", "right": "morado"},
+                {"left": "favourite", "right": "favorito"}
+              ],
+              "hintEs": "Escucha cada palabra en inglés tocándola.",
+              "vocabIds": ["v_l1_twelve", "v_l1_twenty", "v_l1_purple", "v_l1_favourite"]
+            },
+            {
+              "id": "ex_l1_u1_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase",
+              "sentenceWithBlank": "There ___ twenty students in my class.",
+              "translationEs": "Hay veinte alumnos en mi clase.",
+              "ttsText": "There are twenty students in my class.",
+              "options": ["are", "is", "am"],
+              "correctIndex": 0,
+              "hintEs": "Con varios elementos (plural) usamos 'There are'.",
+              "vocabIds": ["v_l1_twenty"]
+            },
+            {
+              "id": "ex_l1_u1_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "El morado es mi color favorito.",
+              "wordBank": ["Purple", "is", "my", "favourite", "colour", "are"],
+              "correctSentence": "Purple is my favourite colour",
+              "hintEs": "Un solo color usa 'is': Purple is my favourite colour.",
+              "vocabIds": ["v_l1_purple", "v_l1_favourite"]
+            },
+            {
+              "id": "ex_l1_u1_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee la descripción y responde",
+              "readingText": "Hugo has got a new skateboard. It is orange and black with twelve small stars on it. Orange is his favourite colour.",
+              "questionEn": "What is Hugo's favourite colour?",
+              "options": ["Orange", "Black", "Purple"],
+              "correctIndex": 0,
+              "hintEs": "Lee la última frase del texto.",
+              "vocabIds": ["v_l1_twelve", "v_l1_favourite"]
+            },
+            {
+              "id": "ex_l1_u1_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "My favourite colour is purple.",
+              "translationEs": "Mi color favorito es el morado.",
+              "hintEs": "Pronuncia 'purple' suave, sin marcar mucho la 'r'.",
+              "vocabIds": ["v_l1_purple", "v_l1_favourite"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1_u2",
+      "order": 2,
+      "title": "My School & My Home",
+      "titleEs": "Mi colegio y mi casa",
+      "icon": "school",
+      "lessons": [
+        {
+          "id": "l1_u2_les1",
+          "order": 1,
+          "title": "Inside My Backpack",
+          "titleEs": "Dentro de mi mochila",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_backpack",
+              "word": "backpack",
+              "translation": "mochila",
+              "exampleEn": "My notebook is in my backpack.",
+              "exampleEs": "Mi cuaderno está en mi mochila."
+            },
+            {
+              "id": "v_l1_notebook",
+              "word": "notebook",
+              "translation": "cuaderno",
+              "exampleEn": "I write English words in my notebook.",
+              "exampleEs": "Escribo palabras en inglés en mi cuaderno."
+            },
+            {
+              "id": "v_l1_ruler",
+              "word": "ruler",
+              "translation": "regla",
+              "exampleEn": "I have got a long ruler.",
+              "exampleEs": "Tengo una regla larga."
+            },
+            {
+              "id": "v_l1_rubber",
+              "word": "rubber",
+              "translation": "goma de borrar",
+              "exampleEn": "Can I borrow your rubber, please?",
+              "exampleEs": "¿Me prestas tu goma, por favor?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u2_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige qué hay en la mochila",
+              "ttsText": "In my backpack, I have got a green notebook and a ruler.",
+              "options": [
+                "Un cuaderno verde y una regla.",
+                "Un libro rojo y unas tijeras.",
+                "Una goma azul y un estuche."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Notebook' es cuaderno y 'ruler' es regla.",
+              "vocabIds": ["v_l1_backpack", "v_l1_notebook", "v_l1_ruler"]
+            },
+            {
+              "id": "ex_l1_u2_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja los objetos escolares",
+              "pairs": [
+                {"left": "backpack", "right": "mochila"},
+                {"left": "notebook", "right": "cuaderno"},
+                {"left": "ruler", "right": "regla"},
+                {"left": "rubber", "right": "goma de borrar"}
+              ],
+              "hintEs": "En inglés británico, la goma de borrar es 'rubber' (en EE. UU., 'eraser').",
+              "vocabIds": ["v_l1_backpack", "v_l1_notebook", "v_l1_ruler", "v_l1_rubber"]
+            },
+            {
+              "id": "ex_l1_u2_1_3",
+              "type": "fill_blank",
+              "promptEs": "Elige la palabra correcta",
+              "sentenceWithBlank": "This ___ my new English notebook.",
+              "translationEs": "Este es mi cuaderno nuevo de inglés.",
+              "ttsText": "This is my new English notebook.",
+              "options": ["is", "are", "have"],
+              "correctIndex": 0,
+              "hintEs": "Para señalar un objeto cercano usamos 'This is'.",
+              "vocabIds": ["v_l1_notebook"]
+            },
+            {
+              "id": "ex_l1_u2_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Mi regla está dentro de mi mochila.",
+              "wordBank": ["My", "ruler", "is", "in", "my", "backpack", "are"],
+              "correctSentence": "My ruler is in my backpack",
+              "hintEs": "Usa 'in' para indicar 'dentro de'.",
+              "vocabIds": ["v_l1_ruler", "v_l1_backpack"]
+            },
+            {
+              "id": "ex_l1_u2_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee la nota de clase y responde",
+              "readingText": "Tomorrow we have Art and Maths. Please bring your ruler, a rubber and your big notebook in your backpack.",
+              "questionEn": "Which two subjects are tomorrow?",
+              "options": ["Art and Maths", "Music and Science", "History and English"],
+              "correctIndex": 0,
+              "hintEs": "Mira la primera frase: 'Tomorrow we have Art and Maths'.",
+              "vocabIds": ["v_l1_ruler", "v_l1_rubber", "v_l1_notebook"]
+            },
+            {
+              "id": "ex_l1_u2_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "My notebook and ruler are in my backpack.",
+              "translationEs": "Mi cuaderno y mi regla están en mi mochila.",
+              "hintEs": "Separa bien las palabras: 'notebook', 'ruler', 'backpack'.",
+              "vocabIds": ["v_l1_notebook", "v_l1_ruler", "v_l1_backpack"]
+            }
+          ]
+        },
+        {
+          "id": "l1_u2_les2",
+          "order": 2,
+          "title": "Rooms in My House",
+          "titleEs": "Habitaciones de mi casa",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_bedroom",
+              "word": "bedroom",
+              "translation": "dormitorio",
+              "exampleEn": "My desk is in my bedroom.",
+              "exampleEs": "Mi escritorio está en mi dormitorio."
+            },
+            {
+              "id": "v_l1_kitchen",
+              "word": "kitchen",
+              "translation": "cocina",
+              "exampleEn": "Dad is cooking in the kitchen.",
+              "exampleEs": "Papá está cocinando en la cocina."
+            },
+            {
+              "id": "v_l1_living_room",
+              "word": "living room",
+              "translation": "salón",
+              "exampleEn": "We watch films in the living room.",
+              "exampleEs": "Vemos películas en el salón."
+            },
+            {
+              "id": "v_l1_garden",
+              "word": "garden",
+              "translation": "jardín",
+              "exampleEn": "There is a small tree in the garden.",
+              "exampleEs": "Hay un árbol pequeño en el jardín."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u2_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige dónde está el sofá",
+              "ttsText": "There is a big sofa in the living room and a small table in the kitchen.",
+              "options": [
+                "El sofá está en el salón y la mesa pequeña en la cocina.",
+                "El sofá está en el dormitorio y la mesa en el jardín.",
+                "Hay dos sofás en la cocina."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Living room' es salón y 'kitchen' es cocina.",
+              "vocabIds": ["v_l1_living_room", "v_l1_kitchen"]
+            },
+            {
+              "id": "ex_l1_u2_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las partes de la casa",
+              "pairs": [
+                {"left": "bedroom", "right": "dormitorio"},
+                {"left": "kitchen", "right": "cocina"},
+                {"left": "living room", "right": "salón"},
+                {"left": "garden", "right": "jardín"}
+              ],
+              "hintEs": "'Bed' (cama) + 'room' (habitación) = dormitorio.",
+              "vocabIds": ["v_l1_bedroom", "v_l1_kitchen", "v_l1_living_room", "v_l1_garden"]
+            },
+            {
+              "id": "ex_l1_u2_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la descripción de la casa",
+              "sentenceWithBlank": "There ___ a sunny garden behind our house.",
+              "translationEs": "Hay un jardín soleado detrás de nuestra casa.",
+              "ttsText": "There is a sunny garden behind our house.",
+              "options": ["is", "are", "be"],
+              "correctIndex": 0,
+              "hintEs": "Como es un solo jardín ('a sunny garden'), usamos 'There is'.",
+              "vocabIds": ["v_l1_garden"]
+            },
+            {
+              "id": "ex_l1_u2_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Hay una cama grande en mi dormitorio.",
+              "wordBank": ["There", "is", "a", "big", "bed", "in", "my", "bedroom", "are"],
+              "correctSentence": "There is a big bed in my bedroom",
+              "hintEs": "En inglés el adjetivo va antes del sustantivo: 'big bed'.",
+              "vocabIds": ["v_l1_bedroom"]
+            },
+            {
+              "id": "ex_l1_u2_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee sobre la casa de Clara y responde",
+              "readingText": "Clara's flat has got two bedrooms, a bright living room and a modern kitchen. There is no garden, but there is a balcony with plants.",
+              "questionEn": "What has Clara's flat got instead of a garden?",
+              "options": [
+                "A balcony with plants",
+                "A swimming pool",
+                "Three bedrooms"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Lee la última frase: 'there is a balcony with plants'.",
+              "vocabIds": ["v_l1_bedroom", "v_l1_living_room", "v_l1_kitchen", "v_l1_garden"]
+            },
+            {
+              "id": "ex_l1_u2_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "There is a bright living room and a small kitchen.",
+              "translationEs": "Hay un salón luminoso y una cocina pequeña.",
+              "hintEs": "Escucha la versión lenta si necesitas practicar 'bright'.",
+              "vocabIds": ["v_l1_living_room", "v_l1_kitchen"]
+            }
+          ]
+        },
+        {
+          "id": "l1_u2_les3",
+          "order": 3,
+          "title": "Where Is It?",
+          "titleEs": "¿Dónde está?",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_under",
+              "word": "under",
+              "translation": "debajo de",
+              "exampleEn": "The ball is under the chair.",
+              "exampleEs": "La pelota está debajo de la silla."
+            },
+            {
+              "id": "v_l1_next_to",
+              "word": "next to",
+              "translation": "al lado de",
+              "exampleEn": "My lamp is next to my bed.",
+              "exampleEs": "Mi lámpara está al lado de mi cama."
+            },
+            {
+              "id": "v_l1_behind",
+              "word": "behind",
+              "translation": "detrás de",
+              "exampleEn": "The cat is hiding behind the door.",
+              "exampleEs": "El gato está escondido detrás de la puerta."
+            },
+            {
+              "id": "v_l1_between",
+              "word": "between",
+              "translation": "entre (dos cosas)",
+              "exampleEn": "The desk is between the window and the shelf.",
+              "exampleEs": "El escritorio está entre la ventana y la estantería."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u2_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige dónde están las zapatillas",
+              "ttsText": "Your trainers are under the bed, next to your football.",
+              "options": [
+                "Debajo de la cama, al lado del balón de fútbol.",
+                "Encima de la mesa, detrás de la mochila.",
+                "Entre la puerta y la ventana."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Under' es debajo y 'next to' es al lado de.",
+              "vocabIds": ["v_l1_under", "v_l1_next_to"]
+            },
+            {
+              "id": "ex_l1_u2_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las preposiciones de lugar",
+              "pairs": [
+                {"left": "under", "right": "debajo de"},
+                {"left": "next to", "right": "al lado de"},
+                {"left": "behind", "right": "detrás de"},
+                {"left": "between", "right": "entre"}
+              ],
+              "hintEs": "Imagina un objeto respecto a una caja para recordar cada una.",
+              "vocabIds": ["v_l1_under", "v_l1_next_to", "v_l1_behind", "v_l1_between"]
+            },
+            {
+              "id": "ex_l1_u2_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase con la preposición correcta",
+              "sentenceWithBlank": "The library is ___ the school and the park.",
+              "translationEs": "La biblioteca está entre el colegio y el parque.",
+              "ttsText": "The library is between the school and the park.",
+              "options": ["between", "under", "on"],
+              "correctIndex": 0,
+              "hintEs": "Cuando algo está en medio de dos lugares usamos 'between'.",
+              "vocabIds": ["v_l1_between"]
+            },
+            {
+              "id": "ex_l1_u2_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "El gato está detrás del sofá.",
+              "wordBank": ["The", "cat", "is", "behind", "the", "sofa", "under"],
+              "correctSentence": "The cat is behind the sofa",
+              "hintEs": "'Detrás de' se dice 'behind'.",
+              "vocabIds": ["v_l1_behind"]
+            },
+            {
+              "id": "ex_l1_u2_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee la pista del tesoro y responde",
+              "readingText": "Treasure Clue 1: Do not look on the table. Look under the blue chair next to the window. The key is in a small red box!",
+              "questionEn": "Where is the small red box?",
+              "options": [
+                "Under the blue chair",
+                "On the table",
+                "Behind the door"
+              ],
+              "correctIndex": 0,
+              "hintEs": "La pista dice: 'Look under the blue chair'.",
+              "vocabIds": ["v_l1_under", "v_l1_next_to"]
+            },
+            {
+              "id": "ex_l1_u2_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "The ball is under the chair next to the door.",
+              "translationEs": "La pelota está debajo de la silla al lado de la puerta.",
+              "hintEs": "Pronuncia con ritmo pausado: 'under the chair', 'next to the door'.",
+              "vocabIds": ["v_l1_under", "v_l1_next_to"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1_u3",
+      "order": 3,
+      "title": "Amazing Animals & Abilities",
+      "titleEs": "Animales increíbles y habilidades",
+      "icon": "animals",
+      "lessons": [
+        {
+          "id": "l1_u3_les1",
+          "order": 1,
+          "title": "Wild Animals",
+          "titleEs": "Animales salvajes",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_dolphin",
+              "word": "dolphin",
+              "translation": "delfín",
+              "exampleEn": "A dolphin is very clever.",
+              "exampleEs": "Un delfín es muy inteligente."
+            },
+            {
+              "id": "v_l1_penguin",
+              "word": "penguin",
+              "translation": "pingüino",
+              "exampleEn": "A penguin can swim, but it cannot fly.",
+              "exampleEs": "Un pingüino puede nadar, pero no puede volar."
+            },
+            {
+              "id": "v_l1_giraffe",
+              "word": "giraffe",
+              "translation": "jirafa",
+              "exampleEn": "The giraffe has got a long neck.",
+              "exampleEs": "La jirafa tiene un cuello largo."
+            },
+            {
+              "id": "v_l1_eagle",
+              "word": "eagle",
+              "translation": "águila",
+              "exampleEn": "The eagle flies high in the sky.",
+              "exampleEs": "El águila vuela alto en el cielo."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u3_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige el animal correcto",
+              "ttsText": "This animal is black and white. It can swim fast, but it cannot fly.",
+              "options": ["A penguin", "An eagle", "A giraffe"],
+              "correctIndex": 0,
+              "hintEs": "Es blanco y negro, nada rápido y no vuela.",
+              "vocabIds": ["v_l1_penguin"]
+            },
+            {
+              "id": "ex_l1_u3_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja cada animal con su nombre en español",
+              "pairs": [
+                {"left": "dolphin", "right": "delfín"},
+                {"left": "penguin", "right": "pingüino"},
+                {"left": "giraffe", "right": "jirafa"},
+                {"left": "eagle", "right": "águila"}
+              ],
+              "hintEs": "Toca cada animal para escuchar su pronunciación.",
+              "vocabIds": ["v_l1_dolphin", "v_l1_penguin", "v_l1_giraffe", "v_l1_eagle"]
+            },
+            {
+              "id": "ex_l1_u3_1_3",
+              "type": "fill_blank",
+              "promptEs": "Completa el dato curioso",
+              "sentenceWithBlank": "A penguin can swim, but it ___ fly.",
+              "translationEs": "Un pingüino puede nadar, pero no puede volar.",
+              "ttsText": "A penguin can swim, but it cannot fly.",
+              "options": ["cannot", "can", "is"],
+              "correctIndex": 0,
+              "hintEs": "La palabra 'but' (pero) indica contraste: no puede volar ('cannot').",
+              "vocabIds": ["v_l1_penguin"]
+            },
+            {
+              "id": "ex_l1_u3_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Un águila puede volar muy alto.",
+              "wordBank": ["An", "eagle", "can", "fly", "very", "high", "swim"],
+              "correctSentence": "An eagle can fly very high",
+              "hintEs": "Usamos 'An' antes de palabras que empiezan por sonido vocal ('eagle').",
+              "vocabIds": ["v_l1_eagle"]
+            },
+            {
+              "id": "ex_l1_u3_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee la ficha del animal y responde",
+              "readingText": "Animal Fact File: Giraffes are the tallest land animals. They have got a long neck to eat leaves from high trees. They can run very fast too!",
+              "questionEn": "Why have giraffes got a long neck?",
+              "options": [
+                "To eat leaves from high trees",
+                "To swim in the ocean",
+                "To fly in the sky"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'long neck' en el texto.",
+              "vocabIds": ["v_l1_giraffe"]
+            },
+            {
+              "id": "ex_l1_u3_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "A dolphin can swim and jump in the sea.",
+              "translationEs": "Un delfín puede nadar y saltar en el mar.",
+              "hintEs": "La 'ph' en 'dolphin' suena como una 'f'.",
+              "vocabIds": ["v_l1_dolphin"]
+            }
+          ]
+        },
+        {
+          "id": "l1_u3_les2",
+          "order": 2,
+          "title": "What Can You Do?",
+          "titleEs": "¿Qué sabes hacer?",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l1_ride_bike",
+              "word": "ride a bike",
+              "translation": "montar en bici",
+              "exampleEn": "I can ride a bike in the park.",
+              "exampleEs": "Sé montar en bici en el parque."
+            },
+            {
+              "id": "v_l1_climb",
+              "word": "climb",
+              "translation": "escalar / trepar",
+              "exampleEn": "Monkeys can climb tall trees.",
+              "exampleEs": "Los monos pueden trepar árboles altos."
+            },
+            {
+              "id": "v_l1_draw",
+              "word": "draw",
+              "translation": "dibujar",
+              "exampleEn": "She can draw amazing comics.",
+              "exampleEs": "Ella sabe dibujar cómics increíbles."
+            },
+            {
+              "id": "v_l1_cook",
+              "word": "cook",
+              "translation": "cocinar",
+              "exampleEn": "Can you cook pancakes?",
+              "exampleEs": "¿Sabes cocinar tortitas?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u3_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige qué sabe hacer Sara",
+              "ttsText": "Sara can draw comics and ride a bike, but she cannot play the piano.",
+              "options": [
+                "Sabe dibujar cómics y montar en bici.",
+                "Sabe tocar el piano y cocinar.",
+                "Sabe escalar y nadar."
+              ],
+              "correctIndex": 0,
+              "hintEs": "Escucha los dos verbos después de 'can': 'draw' y 'ride a bike'.",
+              "vocabIds": ["v_l1_draw", "v_l1_ride_bike"]
+            },
+            {
+              "id": "ex_l1_u3_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja cada habilidad",
+              "pairs": [
+                {"left": "ride a bike", "right": "montar en bici"},
+                {"left": "climb", "right": "escalar o trepar"},
+                {"left": "draw", "right": "dibujar"},
+                {"left": "cook", "right": "cocinar"}
+              ],
+              "hintEs": "Fíjate en 'climb': la 'b' final es muda.",
+              "vocabIds": ["v_l1_ride_bike", "v_l1_climb", "v_l1_draw", "v_l1_cook"]
+            },
+            {
+              "id": "ex_l1_u3_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la pregunta",
+              "sentenceWithBlank": "___ you ride a bike without hands?",
+              "translationEs": "¿Puedes montar en bici sin manos?",
+              "ttsText": "Can you ride a bike without hands?",
+              "options": ["Can", "Is", "Has"],
+              "correctIndex": 0,
+              "hintEs": "Para preguntar si alguien sabe o puede hacer algo empezamos con 'Can'.",
+              "vocabIds": ["v_l1_ride_bike"]
+            },
+            {
+              "id": "ex_l1_u3_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Puedo cocinar pasta con mi papá.",
+              "wordBank": ["I", "can", "cook", "pasta", "with", "my", "dad", "cannot"],
+              "correctSentence": "I can cook pasta with my dad",
+              "hintEs": "Estructura: sujeto + can + verbo + complemento.",
+              "vocabIds": ["v_l1_cook"]
+            },
+            {
+              "id": "ex_l1_u3_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee el club de talentos y responde",
+              "readingText": "At our weekend club, everyone has a special skill. Dani can climb the rock wall in one minute. Mia can draw dinosaurs, and I can cook chocolate muffins.",
+              "questionEn": "What can Dani do?",
+              "options": [
+                "Climb the rock wall",
+                "Draw dinosaurs",
+                "Cook chocolate muffins"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca el nombre 'Dani' en la segunda frase.",
+              "vocabIds": ["v_l1_climb", "v_l1_draw", "v_l1_cook"]
+            },
+            {
+              "id": "ex_l1_u3_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "I can ride a bike and draw comics.",
+              "translationEs": "Sé montar en bici y dibujar cómics.",
+              "hintEs": "'Draw' suena parecido a 'dro'.",
+              "vocabIds": ["v_l1_ride_bike", "v_l1_draw"]
+            }
+          ]
+        },
+        {
+          "id": "l1_u3_les3",
+          "order": 3,
+          "title": "Explorer Challenge (Pre-A1 Review)",
+          "titleEs": "Reto Explorador (Repaso Pre-A1)",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l1_friendly",
+              "word": "friendly",
+              "translation": "simpático / amigable",
+              "exampleEn": "Our new neighbour is very friendly.",
+              "exampleEs": "Nuestro vecino nuevo es muy simpático."
+            },
+            {
+              "id": "v_l1_adventure",
+              "word": "adventure",
+              "translation": "aventura",
+              "exampleEn": "We are ready for an English adventure!",
+              "exampleEs": "¡Estamos listos para una aventura en inglés!"
+            },
+            {
+              "id": "v_l1_clever",
+              "word": "clever",
+              "translation": "listo / inteligente",
+              "exampleEn": "My dog is very clever.",
+              "exampleEs": "Mi perro es muy inteligente."
+            },
+            {
+              "id": "v_l1_ready",
+              "word": "ready",
+              "translation": "listo / preparado",
+              "exampleEn": "Are you ready for Level 2?",
+              "exampleEs": "¿Estás listo para el Nivel 2?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l1_u3_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige la frase correcta",
+              "ttsText": "My dog is very clever and friendly. He sleeps under my desk.",
+              "options": [
+                "Mi perro es muy listo y simpático. Duerme debajo de mi escritorio.",
+                "Mi gato es muy grande y duerme en la cocina.",
+                "Mi perro puede volar y vive en el jardín."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Clever' es listo, 'friendly' es simpático y 'under' es debajo.",
+              "vocabIds": ["v_l1_clever", "v_l1_friendly"]
+            },
+            {
+              "id": "ex_l1_u3_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja estas palabras de explorador",
+              "pairs": [
+                {"left": "friendly", "right": "simpático"},
+                {"left": "adventure", "right": "aventura"},
+                {"left": "clever", "right": "inteligente"},
+                {"left": "ready", "right": "preparado"}
+              ],
+              "hintEs": "Todas son palabras muy útiles para describir personas y retos.",
+              "vocabIds": ["v_l1_friendly", "v_l1_adventure", "v_l1_clever", "v_l1_ready"]
+            },
+            {
+              "id": "ex_l1_u3_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la pregunta final",
+              "sentenceWithBlank": "___ you ready for the next adventure?",
+              "translationEs": "¿Estás preparado para la siguiente aventura?",
+              "ttsText": "Are you ready for the next adventure?",
+              "options": ["Are", "Is", "Has"],
+              "correctIndex": 0,
+              "hintEs": "Con 'you' usamos 'Are you...?'.",
+              "vocabIds": ["v_l1_ready", "v_l1_adventure"]
+            },
+            {
+              "id": "ex_l1_u3_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Estoy preparado para una nueva aventura.",
+              "wordBank": ["I", "am", "ready", "for", "a", "new", "adventure", "is"],
+              "correctSentence": "I am ready for a new adventure",
+              "hintEs": "'I am ready for...' significa 'Estoy listo para...'.",
+              "vocabIds": ["v_l1_ready", "v_l1_adventure"]
+            },
+            {
+              "id": "ex_l1_u3_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee el mensaje del capitán y responde",
+              "readingText": "Great job, Explorer! You can introduce yourself, describe your family and house, and talk about amazing animals. Now you are ready for Level 2!",
+              "questionEn": "What are you ready for now?",
+              "options": ["Level 2", "Going to sleep", "A Maths test"],
+              "correctIndex": 0,
+              "hintEs": "Lee la última frase del mensaje.",
+              "vocabIds": ["v_l1_ready"]
+            },
+            {
+              "id": "ex_l1_u3_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia tu frase de explorador",
+              "targetPhrase": "I am ready for a new English adventure.",
+              "translationEs": "Estoy preparado para una nueva aventura en inglés.",
+              "hintEs": "¡Dilo con seguridad y claridad!",
+              "vocabIds": ["v_l1_ready", "v_l1_adventure"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

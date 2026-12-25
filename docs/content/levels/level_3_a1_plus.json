@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": 1,
+  "id": "level_3_a1_plus",
+  "cefr": "A1+",
+  "order": 3,
+  "title": "Navegante",
+  "subtitle": "Pasado simple, viajes, naturaleza, comparaciones y planes",
+  "accentColor": "#7C4DFF",
+  "units": [
+    {
+      "id": "l3_u1",
+      "order": 1,
+      "title": "Weekend Adventures (Past Simple)",
+      "titleEs": "Aventuras en pasado",
+      "icon": "travel",
+      "lessons": [
+        {
+          "id": "l3_u1_les1",
+          "order": 1,
+          "title": "What Happened Yesterday?",
+          "titleEs": "¿Qué pasó ayer?",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_yesterday",
+              "word": "yesterday",
+              "translation": "ayer",
+              "exampleEn": "Yesterday I visited my cousins.",
+              "exampleEs": "Ayer visité a mis primos."
+            },
+            {
+              "id": "v_l3_visited",
+              "word": "visited",
+              "translation": "visité / visitó",
+              "exampleEn": "We visited an old castle on Sunday.",
+              "exampleEs": "Visitamos un castillo antiguo el domingo."
+            },
+            {
+              "id": "v_l3_watched",
+              "word": "watched",
+              "translation": "vi / vimos (pantalla)",
+              "exampleEn": "I watched an amazing space film.",
+              "exampleEs": "Vi una película increíble del espacio."
+            },
+            {
+              "id": "v_l3_walked",
+              "word": "walked",
+              "translation": "caminé / anduvimos",
+              "exampleEn": "We walked along the beach at sunset.",
+              "exampleEs": "Caminamos por la playa al atardecer."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u1_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha qué hizo Elena ayer",
+              "ttsText": "Yesterday I visited a medieval castle and walked across a wooden bridge.",
+              "options": [
+                "Visitó un castillo medieval y cruzó andando un puente de madera.",
+                "Fue a la playa y nadó en el mar.",
+                "Se quedó en casa y jugó al ajedrez."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Visited' y 'walked' son verbos regulares en pasado (-ed).",
+              "vocabIds": ["v_l3_yesterday", "v_l3_visited", "v_l3_walked"]
+            },
+            {
+              "id": "ex_l3_u1_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja estos verbos en pasado",
+              "pairs": [
+                {"left": "visited", "right": "visité"},
+                {"left": "watched", "right": "vi (una película)"},
+                {"left": "walked", "right": "caminé"},
+                {"left": "yesterday", "right": "ayer"}
+              ],
+              "hintEs": "Los verbos regulares forman el pasado añadiendo -ed.",
+              "vocabIds": ["v_l3_visited", "v_l3_watched", "v_l3_walked", "v_l3_yesterday"]
+            },
+            {
+              "id": "ex_l3_u1_1_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase en pasado",
+              "sentenceWithBlank": "Last night we ___ a documentary about sharks.",
+              "translationEs": "Anoche vimos un documental sobre tiburones.",
+              "ttsText": "Last night we watched a documentary about sharks.",
+              "options": ["watched", "watch", "watching"],
+              "correctIndex": 0,
+              "hintEs": "'Last night' (anoche) indica pasado: 'watched'.",
+              "vocabIds": ["v_l3_watched"]
+            },
+            {
+              "id": "ex_l3_u1_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en pasado",
+              "translationEs": "Ayer visitamos un castillo antiguo.",
+              "wordBank": ["Yesterday", "we", "visited", "an", "old", "castle", "visit"],
+              "correctSentence": "Yesterday we visited an old castle",
+              "hintEs": "Usa 'visited' (pasado) y 'an' antes de 'old'.",
+              "vocabIds": ["v_l3_yesterday", "v_l3_visited"]
+            },
+            {
+              "id": "ex_l3_u1_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee el diario de Mateo y responde",
+              "readingText": "Dear Diary, yesterday was awesome! In the morning we walked in the forest and collected pine cones. In the evening my dad cooked pizza and we watched a funny comedy.",
+              "questionEn": "What did Mateo do in the morning?",
+              "options": [
+                "He walked in the forest",
+                "He visited a museum",
+                "He watched a comedy"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'In the morning' en el texto.",
+              "vocabIds": ["v_l3_yesterday", "v_l3_walked", "v_l3_watched"]
+            },
+            {
+              "id": "ex_l3_u1_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "Yesterday we walked in the forest and visited a castle.",
+              "translationEs": "Ayer caminamos por el bosque y visitamos un castillo.",
+              "hintEs": "En 'castle' la 't' es muda ('casl').",
+              "vocabIds": ["v_l3_yesterday", "v_l3_walked", "v_l3_visited"]
+            }
+          ]
+        },
+        {
+          "id": "l3_u1_les2",
+          "order": 2,
+          "title": "Irregular Past Adventures",
+          "titleEs": "Verbos irregulares en pasado",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_went",
+              "word": "went (go)",
+              "translation": "fui / fuimos",
+              "exampleEn": "We went to the aquarium last weekend.",
+              "exampleEs": "Fuimos al acuario el fin de semana pasado."
+            },
+            {
+              "id": "v_l3_saw",
+              "word": "saw (see)",
+              "translation": "vi / vimos",
+              "exampleEn": "I saw a huge sea turtle!",
+              "exampleEs": "¡Vi una tortuga marina enorme!"
+            },
+            {
+              "id": "v_l3_ate",
+              "word": "ate (eat)",
+              "translation": "comí / comimos",
+              "exampleEn": "We ate ice cream after lunch.",
+              "exampleEs": "Comimos helado después de almorzar."
+            },
+            {
+              "id": "v_l3_took_photos",
+              "word": "took photos (take)",
+              "translation": "hice fotos",
+              "exampleEn": "My sister took photos of the penguins.",
+              "exampleEs": "Mi hermana hizo fotos de los pingüinos."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u1_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha la excursión y elige la opción correcta",
+              "ttsText": "Last Sunday we went to the zoo. We saw three elephants and took lots of photos.",
+              "options": [
+                "Fueron al zoo, vieron tres elefantes e hicieron muchas fotos.",
+                "Fueron a la montaña y comieron bocadillos.",
+                "Fueron al cine y vieron una película de animales."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Went' = fuimos, 'saw' = vimos, 'took' = hicimos (fotos).",
+              "vocabIds": ["v_l3_went", "v_l3_saw", "v_l3_took_photos"]
+            },
+            {
+              "id": "ex_l3_u1_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja cada verbo irregular con su pasado",
+              "pairs": [
+                {"left": "go", "right": "went (fui)"},
+                {"left": "see", "right": "saw (vi)"},
+                {"left": "eat", "right": "ate (comí)"},
+                {"left": "take", "right": "took (hice/tomé)"}
+              ],
+              "hintEs": "Son los 4 irregulares más frecuentes para contar viajes.",
+              "vocabIds": ["v_l3_went", "v_l3_saw", "v_l3_ate", "v_l3_took_photos"]
+            },
+            {
+              "id": "ex_l3_u1_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase en pasado",
+              "sentenceWithBlank": "At the seaside, we ___ fresh fruit and swam in the sea.",
+              "translationEs": "En la costa comimos fruta fresca y nadamos en el mar.",
+              "ttsText": "At the seaside, we ate fresh fruit and swam in the sea.",
+              "options": ["ate", "eat", "eated"],
+              "correctIndex": 0,
+              "hintEs": "'Eat' es irregular: su pasado es 'ate' (nunca 'eated').",
+              "vocabIds": ["v_l3_ate"]
+            },
+            {
+              "id": "ex_l3_u1_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en pasado",
+              "translationEs": "El sábado pasado fuimos a la playa.",
+              "wordBank": ["Last", "Saturday", "we", "went", "to", "the", "beach", "go"],
+              "correctSentence": "Last Saturday we went to the beach",
+              "hintEs": "Pasado de 'go' = 'went'.",
+              "vocabIds": ["v_l3_went"]
+            },
+            {
+              "id": "ex_l3_u1_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee la postal de viaje y responde",
+              "readingText": "Hi Grandad! Yesterday we went to the natural park by train. We saw wild deer near the lake, ate our sandwiches under a big oak tree and took twenty photos!",
+              "questionEn": "How did they travel to the natural park?",
+              "options": ["By train", "By plane", "By boat"],
+              "correctIndex": 0,
+              "hintEs": "Mira el final de la segunda frase: 'by train'.",
+              "vocabIds": ["v_l3_went", "v_l3_saw", "v_l3_ate", "v_l3_took_photos"]
+            },
+            {
+              "id": "ex_l3_u1_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "We went to the aquarium and saw giant turtles.",
+              "translationEs": "Fuimos al acuario y vimos tortugas gigantes.",
+              "hintEs": "'Saw' se pronuncia como una 'o' larga ('so').",
+              "vocabIds": ["v_l3_went", "v_l3_saw"]
+            }
+          ]
+        },
+        {
+          "id": "l3_u1_les3",
+          "order": 3,
+          "title": "Questions & Negatives in the Past",
+          "titleEs": "Preguntas y negaciones en pasado",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_didnt",
+              "word": "did not / didn't",
+              "translation": "no (en pasado)",
+              "exampleEn": "It didn't rain on our camping trip.",
+              "exampleEs": "No llovió en nuestra excursión de acampada."
+            },
+            {
+              "id": "v_l3_did_you",
+              "word": "Did you...?",
+              "translation": "¿Tú... (en pasado)?",
+              "exampleEn": "Did you enjoy the school trip?",
+              "exampleEs": "¿Disfrutaste la excursión del colegio?"
+            },
+            {
+              "id": "v_l3_luggage",
+              "word": "suitcase",
+              "translation": "maleta",
+              "exampleEn": "I packed my suitcase last night.",
+              "exampleEs": "Hice mi maleta anoche."
+            },
+            {
+              "id": "v_l3_ticket",
+              "word": "ticket",
+              "translation": "billete / entrada",
+              "exampleEn": "Did you buy the train tickets?",
+              "exampleEs": "¿Compraste los billetes de tren?"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u1_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige qué pasó realmente",
+              "ttsText": "We went camping, and luckily it did not rain! Did we see stars at night? Yes, hundreds of them!",
+              "options": [
+                "No llovió y vieron cientos de estrellas por la noche.",
+                "Llovió mucho y no pudieron salir de la tienda.",
+                "Olvidaron las entradas en casa."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'It did not rain' = no llovió.",
+              "vocabIds": ["v_l3_didnt", "v_l3_did_you"]
+            },
+            {
+              "id": "ex_l3_u1_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las palabras y estructuras",
+              "pairs": [
+                {"left": "Did you go?", "right": "¿Fuiste?"},
+                {"left": "I didn't see it", "right": "No lo vi"},
+                {"left": "suitcase", "right": "maleta"},
+                {"left": "ticket", "right": "billete o entrada"}
+              ],
+              "hintEs": "Cuando usamos 'did / didn't', el verbo vuelve a su forma base (go, see).",
+              "vocabIds": ["v_l3_did_you", "v_l3_didnt", "v_l3_luggage", "v_l3_ticket"]
+            },
+            {
+              "id": "ex_l3_u1_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la negación en pasado (¡truco importante!)",
+              "sentenceWithBlank": "I didn't ___ my suitcase until Sunday morning.",
+              "translationEs": "No hice mi maleta hasta el domingo por la mañana.",
+              "ttsText": "I didn't pack my suitcase until Sunday morning.",
+              "options": ["pack", "packed", "packing"],
+              "correctIndex": 0,
+              "hintEs": "Después de 'didn't' el verbo va sin -ed: 'didn't pack'.",
+              "vocabIds": ["v_l3_didnt", "v_l3_luggage"]
+            },
+            {
+              "id": "ex_l3_u1_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la pregunta en pasado",
+              "translationEs": "¿Compraste las entradas del museo?",
+              "wordBank": ["Did", "you", "buy", "the", "museum", "tickets", "bought"],
+              "correctSentence": "Did you buy the museum tickets",
+              "hintEs": "Como ya usamos 'Did', el verbo es 'buy' (no 'bought').",
+              "vocabIds": ["v_l3_did_you", "v_l3_ticket"]
+            },
+            {
+              "id": "ex_l3_u1_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee el chat entre amigos y responde",
+              "readingText": "Alex: Did you like the planetarium? Sara: Yes, I loved it! We didn't have time to visit the gift shop, but the space show was incredible.",
+              "questionEn": "What did Sara NOT have time to do?",
+              "options": [
+                "Visit the gift shop",
+                "Watch the space show",
+                "Buy a ticket"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'We didn't have time to...' en la respuesta de Sara.",
+              "vocabIds": ["v_l3_did_you", "v_l3_didnt"]
+            },
+            {
+              "id": "ex_l3_u1_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la pregunta",
+              "targetPhrase": "Did you enjoy your trip to the mountains?",
+              "translationEs": "¿Disfrutaste tu viaje a las montañas?",
+              "hintEs": "Entona ligeramente hacia arriba al final por ser una pregunta.",
+              "vocabIds": ["v_l3_did_you"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3_u2",
+      "order": 2,
+      "title": "Nature & Comparisons",
+      "titleEs": "Naturaleza y comparaciones",
+      "icon": "nature",
+      "lessons": [
+        {
+          "id": "l3_u2_les1",
+          "order": 1,
+          "title": "Faster, Taller, Stronger",
+          "titleEs": "Comparativos en la naturaleza",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_faster_than",
+              "word": "faster than",
+              "translation": "más rápido que",
+              "exampleEn": "A cheetah is faster than a lion.",
+              "exampleEs": "Un guepardo es más rápido que un león."
+            },
+            {
+              "id": "v_l3_bigger_than",
+              "word": "bigger than",
+              "translation": "más grande que",
+              "exampleEn": "A blue whale is bigger than a bus.",
+              "exampleEs": "Una ballena azul es más grande que un autobús."
+            },
+            {
+              "id": "v_l3_heavier",
+              "word": "heavier",
+              "translation": "más pesado",
+              "exampleEn": "An elephant is heavier than a zebra.",
+              "exampleEs": "Un elefante es más pesado que una cebra."
+            },
+            {
+              "id": "v_l3_river",
+              "word": "river",
+              "translation": "río",
+              "exampleEn": "The Nile is a very long river.",
+              "exampleEs": "El Nilo es un río muy largo."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u2_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha la comparación y elige la afirmación correcta",
+              "ttsText": "A blue whale is much bigger and heavier than an elephant.",
+              "options": [
+                "Una ballena azul es mucho más grande y pesada que un elefante.",
+                "Un elefante es más pesado que una ballena azul.",
+                "Una ballena azul es más rápida que un guepardo."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Bigger' = más grande; 'heavier' = más pesado.",
+              "vocabIds": ["v_l3_bigger_than", "v_l3_heavier"]
+            },
+            {
+              "id": "ex_l3_u2_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja cada adjetivo con su comparativo",
+              "pairs": [
+                {"left": "fast", "right": "faster (más rápido)"},
+                {"left": "big", "right": "bigger (más grande)"},
+                {"left": "heavy", "right": "heavier (más pesado)"},
+                {"left": "tall", "right": "taller (más alto)"}
+              ],
+              "hintEs": "Adjetivos cortos añaden -er ('heavy' cambia la 'y' por 'ier').",
+              "vocabIds": ["v_l3_faster_than", "v_l3_bigger_than", "v_l3_heavier"]
+            },
+            {
+              "id": "ex_l3_u2_1_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la comparación",
+              "sentenceWithBlank": "A mountain bike is stronger ___ a scooter.",
+              "translationEs": "Una bici de montaña es más resistente que un patinete.",
+              "ttsText": "A mountain bike is stronger than a scooter.",
+              "options": ["than", "that", "then"],
+              "correctIndex": 0,
+              "hintEs": "Para decir 'que' en una comparación usamos siempre 'than'.",
+              "vocabIds": ["v_l3_faster_than"]
+            },
+            {
+              "id": "ex_l3_u2_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la comparación en inglés",
+              "translationEs": "Este río es más ancho que ese arroyo.",
+              "wordBank": ["This", "river", "is", "wider", "than", "that", "stream", "more"],
+              "correctSentence": "This river is wider than that stream",
+              "hintEs": "Estructura: sujeto + is + adjetivo-er + than + comparación.",
+              "vocabIds": ["v_l3_river"]
+            },
+            {
+              "id": "ex_l3_u2_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee las curiosidades de la Tierra y responde",
+              "readingText": "Earth Facts: Mount Everest is taller than Mont Blanc, and the Amazon River is wider than the Thames. Nature is full of records!",
+              "questionEn": "Which mountain is taller?",
+              "options": ["Mount Everest", "Mont Blanc", "They are the same"],
+              "correctIndex": 0,
+              "hintEs": "Lee el principio: 'Mount Everest is taller than Mont Blanc'.",
+              "vocabIds": ["v_l3_river"]
+            },
+            {
+              "id": "ex_l3_u2_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la comparación",
+              "targetPhrase": "A cheetah is faster than a horse.",
+              "translationEs": "Un guepardo es más rápido que un caballo.",
+              "hintEs": "Pronuncia 'cheetah' como 'chi-ta'.",
+              "vocabIds": ["v_l3_faster_than"]
+            }
+          ]
+        },
+        {
+          "id": "l3_u2_les2",
+          "order": 2,
+          "title": "World Records (Superlatives)",
+          "titleEs": "Récords del mundo (Superlativos)",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_the_biggest",
+              "word": "the biggest",
+              "translation": "el más grande",
+              "exampleEn": "The Pacific is the biggest ocean.",
+              "exampleEs": "El Pacífico es el océano más grande."
+            },
+            {
+              "id": "v_l3_the_highest",
+              "word": "the highest",
+              "translation": "el más alto",
+              "exampleEn": "Everest is the highest mountain on Earth.",
+              "exampleEs": "El Everest es la montaña más alta de la Tierra."
+            },
+            {
+              "id": "v_l3_the_most_interesting",
+              "word": "the most interesting",
+              "translation": "el más interesante",
+              "exampleEn": "Space is the most interesting topic for me.",
+              "exampleEs": "El espacio es el tema más interesante para mí."
+            },
+            {
+              "id": "v_l3_desert",
+              "word": "desert",
+              "translation": "desierto",
+              "exampleEn": "The Sahara is a huge hot desert.",
+              "exampleEs": "El Sáhara es un enorme desierto caluroso."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u2_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha el récord y elige la respuesta correcta",
+              "ttsText": "Jupiter is the biggest planet in our solar system.",
+              "options": [
+                "Júpiter es el planeta más grande del sistema solar.",
+                "Marte es el planeta más caliente del sistema solar.",
+                "La Tierra es el planeta más pequeño."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'The biggest' significa 'el más grande'.",
+              "vocabIds": ["v_l3_the_biggest"]
+            },
+            {
+              "id": "ex_l3_u2_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja los superlativos",
+              "pairs": [
+                {"left": "the biggest", "right": "el más grande"},
+                {"left": "the highest", "right": "el más alto"},
+                {"left": "the most interesting", "right": "el más interesante"},
+                {"left": "desert", "right": "desierto"}
+              ],
+              "hintEs": "Adjetivos cortos usan 'the ...-est'; largos usan 'the most ...'.",
+              "vocabIds": ["v_l3_the_biggest", "v_l3_the_highest", "v_l3_the_most_interesting", "v_l3_desert"]
+            },
+            {
+              "id": "ex_l3_u2_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa el superlativo",
+              "sentenceWithBlank": "This is ___ most interesting book in the library!",
+              "translationEs": "¡Este es el libro más interesante de la biblioteca!",
+              "ttsText": "This is the most interesting book in the library!",
+              "options": ["the", "a", "than"],
+              "correctIndex": 0,
+              "hintEs": "Los superlativos siempre llevan 'the' delante: 'the most interesting'.",
+              "vocabIds": ["v_l3_the_most_interesting"]
+            },
+            {
+              "id": "ex_l3_u2_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "El Pacífico es el océano más grande.",
+              "wordBank": ["The", "Pacific", "is", "the", "biggest", "ocean", "bigger"],
+              "correctSentence": "The Pacific is the biggest ocean",
+              "hintEs": "Para récords usamos superlativo ('the biggest'), no comparativo.",
+              "vocabIds": ["v_l3_the_biggest"]
+            },
+            {
+              "id": "ex_l3_u2_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee el cuestionario de geografía y responde",
+              "readingText": "Geography Quiz: The Atacama Desert in Chile is one of the driest places on Earth. Meanwhile, Mount Everest is the highest mountain above sea level.",
+              "questionEn": "Which desert is mentioned as one of the driest places?",
+              "options": [
+                "The Atacama Desert",
+                "The Sahara Desert",
+                "The Gobi Desert"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Lee el inicio de la primera frase.",
+              "vocabIds": ["v_l3_desert", "v_l3_the_highest"]
+            },
+            {
+              "id": "ex_l3_u2_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "Everest is the highest mountain on Earth.",
+              "translationEs": "El Everest es la montaña más alta de la Tierra.",
+              "hintEs": "'Highest' suena como 'hai-est'.",
+              "vocabIds": ["v_l3_the_highest"]
+            }
+          ]
+        },
+        {
+          "id": "l3_u2_les3",
+          "order": 3,
+          "title": "Protecting Our Planet",
+          "titleEs": "Cuidar nuestro planeta",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_recycle",
+              "word": "recycle",
+              "translation": "reciclar",
+              "exampleEn": "We recycle paper, glass and plastic at home.",
+              "exampleEs": "Reciclamos papel, vidrio y plástico en casa."
+            },
+            {
+              "id": "v_l3_save_water",
+              "word": "save water",
+              "translation": "ahorrar agua",
+              "exampleEn": "Turn off the tap to save water.",
+              "exampleEs": "Cierra el grifo para ahorrar agua."
+            },
+            {
+              "id": "v_l3_because",
+              "word": "because",
+              "translation": "porque",
+              "exampleEn": "I walk to school because it keeps the air clean.",
+              "exampleEs": "Voy andando al colegio porque mantiene el aire limpio."
+            },
+            {
+              "id": "v_l3_environment",
+              "word": "environment",
+              "translation": "medio ambiente",
+              "exampleEn": "Everyone can help protect the environment.",
+              "exampleEs": "Todos podemos ayudar a proteger el medio ambiente."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u2_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha el consejo ecológico y elige la opción correcta",
+              "ttsText": "We take reusable bottles to school because we want to use less plastic.",
+              "options": [
+                "Llevan botellas reutilizables al colegio porque quieren usar menos plástico.",
+                "Compran botellas de plástico todos los días.",
+                "Reciclan solo los viernes en el parque."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Because' explica el motivo: 'we want to use less plastic'.",
+              "vocabIds": ["v_l3_because"]
+            },
+            {
+              "id": "ex_l3_u2_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja el vocabulario ecológico",
+              "pairs": [
+                {"left": "recycle", "right": "reciclar"},
+                {"left": "save water", "right": "ahorrar agua"},
+                {"left": "because", "right": "porque"},
+                {"left": "environment", "right": "medio ambiente"}
+              ],
+              "hintEs": "'Save' también significa ahorrar (save water, save energy).",
+              "vocabIds": ["v_l3_recycle", "v_l3_save_water", "v_l3_because", "v_l3_environment"]
+            },
+            {
+              "id": "ex_l3_u2_3_3",
+              "type": "fill_blank",
+              "promptEs": "Conecta la acción con su motivo",
+              "sentenceWithBlank": "We plant trees ___ they give us fresh air.",
+              "translationEs": "Plantamos árboles porque nos dan aire limpio.",
+              "ttsText": "We plant trees because they give us fresh air.",
+              "options": ["because", "but", "or"],
+              "correctIndex": 0,
+              "hintEs": "Para explicar la razón usamos 'because'.",
+              "vocabIds": ["v_l3_because"]
+            },
+            {
+              "id": "ex_l3_u2_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Reciclamos plástico para ayudar al medio ambiente.",
+              "wordBank": ["We", "recycle", "plastic", "to", "help", "the", "environment", "because"],
+              "correctSentence": "We recycle plastic to help the environment",
+              "hintEs": "Para expresar finalidad ('para ayudar') usamos 'to help'.",
+              "vocabIds": ["v_l3_recycle", "v_l3_environment"]
+            },
+            {
+              "id": "ex_l3_u2_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee el póster del Eco-Club y responde",
+              "readingText": "Eco-Club Rules: 1) Turn off lights when you leave a room. 2) Save water while brushing your teeth. 3) Recycle paper in the blue bin. Small habits make a big difference!",
+              "questionEn": "Where should you recycle paper?",
+              "options": [
+                "In the blue bin",
+                "In the green garden",
+                "Under your desk"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Lee la regla número 3 del póster.",
+              "vocabIds": ["v_l3_save_water", "v_l3_recycle"]
+            },
+            {
+              "id": "ex_l3_u2_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "We recycle paper and save water every day.",
+              "translationEs": "Reciclamos papel y ahorramos agua todos los días.",
+              "hintEs": "Pronuncia 'recycle' como 'ri-sai-kl'.",
+              "vocabIds": ["v_l3_recycle", "v_l3_save_water"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l3_u3",
+      "order": 3,
+      "title": "Future Plans & Tech",
+      "titleEs": "Planes futuros y tecnología",
+      "icon": "tech",
+      "lessons": [
+        {
+          "id": "l3_u3_les1",
+          "order": 1,
+          "title": "Going To — My Plans",
+          "titleEs": "Mis planes con 'going to'",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_going_to",
+              "word": "am going to",
+              "translation": "voy a (plan futuro)",
+              "exampleEn": "I am going to learn how to code.",
+              "exampleEs": "Voy a aprender a programar."
+            },
+            {
+              "id": "v_l3_next_week",
+              "word": "next week",
+              "translation": "la semana que viene",
+              "exampleEn": "Next week we are going to build a robot.",
+              "exampleEs": "La semana que viene vamos a construir un robot."
+            },
+            {
+              "id": "v_l3_tomorrow",
+              "word": "tomorrow",
+              "translation": "mañana",
+              "exampleEn": "Tomorrow I am going to visit my grandparents.",
+              "exampleEs": "Mañana voy a visitar a mis abuelos."
+            },
+            {
+              "id": "v_l3_build",
+              "word": "build",
+              "translation": "construir",
+              "exampleEn": "They are going to build a treehouse.",
+              "exampleEs": "Ellos van a construir una casa en el árbol."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u3_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha los planes de Sofía y elige la opción correcta",
+              "ttsText": "Tomorrow I am going to visit the robotics fair and build a small solar car.",
+              "options": [
+                "Mañana va a visitar la feria de robótica y construir un coche solar pequeño.",
+                "Ayer construyó un cohete de papel en clase.",
+                "La semana que viene va a ir a la playa."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Tomorrow' = mañana; 'am going to' = voy a.",
+              "vocabIds": ["v_l3_tomorrow", "v_l3_going_to", "v_l3_build"]
+            },
+            {
+              "id": "ex_l3_u3_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las expresiones de futuro",
+              "pairs": [
+                {"left": "tomorrow", "right": "mañana"},
+                {"left": "next week", "right": "la semana que viene"},
+                {"left": "am going to", "right": "voy a"},
+                {"left": "build", "right": "construir"}
+              ],
+              "hintEs": "'Build' se pronuncia parecido a 'bild' (la 'u' no suena).",
+              "vocabIds": ["v_l3_tomorrow", "v_l3_next_week", "v_l3_going_to", "v_l3_build"]
+            },
+            {
+              "id": "ex_l3_u3_1_3",
+              "type": "fill_blank",
+              "promptEs": "Completa el plan para el próximo sábado",
+              "sentenceWithBlank": "We ___ going to bake banana muffins tomorrow.",
+              "translationEs": "Vamos a hornear magdalenas de plátano mañana.",
+              "ttsText": "We are going to bake banana muffins tomorrow.",
+              "options": ["are", "is", "am"],
+              "correctIndex": 0,
+              "hintEs": "Con 'We' usamos 'are going to'.",
+              "vocabIds": ["v_l3_going_to", "v_l3_tomorrow"]
+            },
+            {
+              "id": "ex_l3_u3_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye el plan en inglés",
+              "translationEs": "La semana que viene voy a construir un robot.",
+              "wordBank": ["Next", "week", "I", "am", "going", "to", "build", "a", "robot", "built"],
+              "correctSentence": "Next week I am going to build a robot",
+              "hintEs": "Después de 'going to' va el verbo en forma base ('build').",
+              "vocabIds": ["v_l3_next_week", "v_l3_going_to", "v_l3_build"]
+            },
+            {
+              "id": "ex_l3_u3_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee el anuncio del taller y responde",
+              "readingText": "Saturday Maker Workshop: Next week, kids aged 9 to 12 are going to design and build a paper bridge. Then we are going to test how many books it can hold!",
+              "questionEn": "What are the kids going to build?",
+              "options": [
+                "A paper bridge",
+                "A wooden house",
+                "A plastic boat"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'design and build' en el anuncio.",
+              "vocabIds": ["v_l3_next_week", "v_l3_going_to", "v_l3_build"]
+            },
+            {
+              "id": "ex_l3_u3_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "Tomorrow I am going to build a cool robot.",
+              "translationEs": "Mañana voy a construir un robot genial.",
+              "hintEs": "Recuerda: 'build' suena como 'bild'.",
+              "vocabIds": ["v_l3_tomorrow", "v_l3_going_to", "v_l3_build"]
+            }
+          ]
+        },
+        {
+          "id": "l3_u3_les2",
+          "order": 2,
+          "title": "Smart Gadgets & Coding",
+          "titleEs": "Inventos y programación",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_keyboard",
+              "word": "keyboard",
+              "translation": "teclado",
+              "exampleEn": "I type my story on the keyboard.",
+              "exampleEs": "Escribo mi historia en el teclado."
+            },
+            {
+              "id": "v_l3_screen",
+              "word": "screen",
+              "translation": "pantalla",
+              "exampleEn": "Do not sit too close to the screen.",
+              "exampleEs": "No te sientes demasiado cerca de la pantalla."
+            },
+            {
+              "id": "v_l3_inventor",
+              "word": "inventor",
+              "translation": "inventor / inventora",
+              "exampleEn": "She wants to be an inventor one day.",
+              "exampleEs": "Ella quiere ser inventora algún día."
+            },
+            {
+              "id": "v_l3_useful",
+              "word": "useful",
+              "translation": "útil",
+              "exampleEn": "A compass is very useful in the mountains.",
+              "exampleEs": "Una brújula es muy útil en la montaña."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u3_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige qué quiere crear Lucas",
+              "ttsText": "Lucas wants to be an inventor and create a useful robot that waters plants.",
+              "options": [
+                "Quiere ser inventor y crear un robot útil que riegue las plantas.",
+                "Quiere comprar un teclado nuevo para su ordenador.",
+                "Quiere arreglar la pantalla de su tablet."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Inventor' = inventor; 'useful' = útil.",
+              "vocabIds": ["v_l3_inventor", "v_l3_useful"]
+            },
+            {
+              "id": "ex_l3_u3_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las palabras de tecnología",
+              "pairs": [
+                {"left": "keyboard", "right": "teclado"},
+                {"left": "screen", "right": "pantalla"},
+                {"left": "inventor", "right": "inventor"},
+                {"left": "useful", "right": "útil"}
+              ],
+              "hintEs": "'Key' (tecla) + 'board' (tablero) = teclado.",
+              "vocabIds": ["v_l3_keyboard", "v_l3_screen", "v_l3_inventor", "v_l3_useful"]
+            },
+            {
+              "id": "ex_l3_u3_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase con el adjetivo adecuado",
+              "sentenceWithBlank": "This dictionary app is very ___ for learning new words.",
+              "translationEs": "Esta app de diccionario es muy útil para aprender palabras nuevas.",
+              "ttsText": "This dictionary app is very useful for learning new words.",
+              "options": ["useful", "windy", "hungry"],
+              "correctIndex": 0,
+              "hintEs": "'Útil' en inglés se dice 'useful'.",
+              "vocabIds": ["v_l3_useful"]
+            },
+            {
+              "id": "ex_l3_u3_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Quiero ser un joven inventor.",
+              "wordBank": ["I", "want", "to", "be", "a", "young", "inventor", "an"],
+              "correctSentence": "I want to be a young inventor",
+              "hintEs": "Como 'young' empieza por sonido consonante, usamos 'a young inventor'.",
+              "vocabIds": ["v_l3_inventor"]
+            },
+            {
+              "id": "ex_l3_u3_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee el consejo de tecnología saludable y responde",
+              "readingText": "Healthy Tech Tip: Coding games on a screen can be fun and useful, but remember to take a break every 20 minutes and rest your eyes!",
+              "questionEn": "How often should you take a break from the screen?",
+              "options": [
+                "Every 20 minutes",
+                "Once a week",
+                "Every 3 hours"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'take a break' en el texto.",
+              "vocabIds": ["v_l3_screen", "v_l3_useful"]
+            },
+            {
+              "id": "ex_l3_u3_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "A solar torch is very useful for camping.",
+              "translationEs": "Una linterna solar es muy útil para acampar.",
+              "hintEs": "Pronuncia 'useful' como 'ius-ful'.",
+              "vocabIds": ["v_l3_useful"]
+            }
+          ]
+        },
+        {
+          "id": "l3_u3_les3",
+          "order": 3,
+          "title": "Navigator Finale (A1+ Review)",
+          "titleEs": "Reto Navegante (Repaso A1+)",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l3_proud",
+              "word": "proud",
+              "translation": "orgulloso",
+              "exampleEn": "You should be proud of your English progress!",
+              "exampleEs": "¡Deberías estar orgulloso de tu progreso en inglés!"
+            },
+            {
+              "id": "v_l3_journey",
+              "word": "journey",
+              "translation": "viaje / trayecto",
+              "exampleEn": "Learning a language is an exciting journey.",
+              "exampleEs": "Aprender un idioma es un viaje emocionante."
+            },
+            {
+              "id": "v_l3_challenge",
+              "word": "challenge",
+              "translation": "reto / desafío",
+              "exampleEn": "I am ready for the next challenge.",
+              "exampleEs": "Estoy listo para el siguiente reto."
+            },
+            {
+              "id": "v_l3_confident",
+              "word": "confident",
+              "translation": "seguro de sí mismo",
+              "exampleEn": "Now I feel more confident speaking English.",
+              "exampleEs": "Ahora me siento más seguro hablando inglés."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l3_u3_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha el mensaje final y elige la opción correcta",
+              "ttsText": "Last month I started this journey, and today I feel more confident and proud of my progress.",
+              "options": [
+                "Empezó este viaje el mes pasado y hoy se siente más seguro y orgulloso de su progreso.",
+                "Empezará el viaje el año que viene porque hoy está cansado.",
+                "Prefiere dejar los retos para más adelante."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Confident' = seguro; 'proud' = orgulloso.",
+              "vocabIds": ["v_l3_journey", "v_l3_confident", "v_l3_proud"]
+            },
+            {
+              "id": "ex_l3_u3_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja tus palabras de Navegante",
+              "pairs": [
+                {"left": "proud", "right": "orgulloso"},
+                {"left": "journey", "right": "viaje o trayecto"},
+                {"left": "challenge", "right": "reto"},
+                {"left": "confident", "right": "seguro de sí mismo"}
+              ],
+              "hintEs": "'Journey' se refiere al recorrido o trayecto de un viaje.",
+              "vocabIds": ["v_l3_proud", "v_l3_journey", "v_l3_challenge", "v_l3_confident"]
+            },
+            {
+              "id": "ex_l3_u3_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase combinando comparación",
+              "sentenceWithBlank": "Today I am more ___ than last month!",
+              "translationEs": "¡Hoy estoy más seguro que el mes pasado!",
+              "ttsText": "Today I am more confident than last month!",
+              "options": ["confident", "tall", "fast"],
+              "correctIndex": 0,
+              "hintEs": "Con 'more ... than' usamos un adjetivo largo: 'more confident than'.",
+              "vocabIds": ["v_l3_confident"]
+            },
+            {
+              "id": "ex_l3_u3_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye tu frase de cierre",
+              "translationEs": "Voy a disfrutar el siguiente reto.",
+              "wordBank": ["I", "am", "going", "to", "enjoy", "the", "next", "challenge", "enjoyed"],
+              "correctSentence": "I am going to enjoy the next challenge",
+              "hintEs": "'Am going to' + verbo base ('enjoy').",
+              "vocabIds": ["v_l3_challenge"]
+            },
+            {
+              "id": "ex_l3_u3_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee tu diploma de Navegante y responde",
+              "readingText": "Navigator Diploma: You talked about past adventures, compared amazing places on Earth and planned future projects. Be proud of your journey — you are ready for A2!",
+              "questionEn": "Which level are you ready for next?",
+              "options": ["A2", "Pre-A1", "None"],
+              "correctIndex": 0,
+              "hintEs": "Lee el final del diploma.",
+              "vocabIds": ["v_l3_proud", "v_l3_journey"]
+            },
+            {
+              "id": "ex_l3_u3_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia tu frase de Navegante",
+              "targetPhrase": "I feel confident and proud of my English journey.",
+              "translationEs": "Me siento seguro y orgulloso de mi viaje en inglés.",
+              "hintEs": "¡Excelente trabajo! Pronuncia 'proud' con fuerza y claridad.",
+              "vocabIds": ["v_l3_confident", "v_l3_proud", "v_l3_journey"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

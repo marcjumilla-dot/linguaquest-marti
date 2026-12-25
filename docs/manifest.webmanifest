@@ -1,0 +1,26 @@
+{
+  "name": "LinguaQuest Martí",
+  "short_name": "LinguaQuest",
+  "description": "Aprende inglés paso a paso (Pre-A1 a A1+) — 100% offline y privado para 10 años.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F8F7",
+  "theme_color": "#1F7A6E",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": 1,
+  "id": "level_2_a1",
+  "cefr": "A1",
+  "order": 2,
+  "title": "Aventurero",
+  "subtitle": "Rutinas diarias, comida, gustos, ciudad y tiempo libre",
+  "accentColor": "#2B6CB0",
+  "units": [
+    {
+      "id": "l2_u1",
+      "order": 1,
+      "title": "My Daily Routine",
+      "titleEs": "Mi rutina diaria",
+      "icon": "routine",
+      "lessons": [
+        {
+          "id": "l2_u1_les1",
+          "order": 1,
+          "title": "Morning Habits",
+          "titleEs": "Hábitos de la mañana",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_wake_up",
+              "word": "wake up",
+              "translation": "despertarse",
+              "exampleEn": "I wake up at half past seven.",
+              "exampleEs": "Me despierto a las siete y media."
+            },
+            {
+              "id": "v_l2_breakfast",
+              "word": "breakfast",
+              "translation": "desayuno",
+              "exampleEn": "We have breakfast together in the kitchen.",
+              "exampleEs": "Desayunamos juntos en la cocina."
+            },
+            {
+              "id": "v_l2_brush_teeth",
+              "word": "brush my teeth",
+              "translation": "cepillarme los dientes",
+              "exampleEn": "I brush my teeth after breakfast.",
+              "exampleEs": "Me cepillo los dientes después de desayunar."
+            },
+            {
+              "id": "v_l2_get_dressed",
+              "word": "get dressed",
+              "translation": "vestirse",
+              "exampleEn": "She gets dressed quickly on school days.",
+              "exampleEs": "Ella se viste rápido los días de colegio."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u1_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha la rutina de Marcos y elige la opción correcta",
+              "ttsText": "I wake up at seven thirty, have breakfast and walk to school.",
+              "options": [
+                "Se despierta a las siete y media, desayuna y va andando al colegio.",
+                "Se despierta a las ocho y media y va en autobús al colegio.",
+                "Desayuna en el parque después de clase."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Seven thirty' son las siete y media y 'walk to school' es ir andando.",
+              "vocabIds": ["v_l2_wake_up", "v_l2_breakfast"]
+            },
+            {
+              "id": "ex_l2_u1_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja cada acción de la mañana",
+              "pairs": [
+                {"left": "wake up", "right": "despertarse"},
+                {"left": "have breakfast", "right": "desayunar"},
+                {"left": "brush my teeth", "right": "cepillarme los dientes"},
+                {"left": "get dressed", "right": "vestirse"}
+              ],
+              "hintEs": "Recuerda que en inglés desayunar es 'have breakfast'.",
+              "vocabIds": ["v_l2_wake_up", "v_l2_breakfast", "v_l2_brush_teeth", "v_l2_get_dressed"]
+            },
+            {
+              "id": "ex_l2_u1_1_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la rutina en Present Simple",
+              "sentenceWithBlank": "My brother ___ his teeth before school.",
+              "translationEs": "Mi hermano se cepilla los dientes antes del colegio.",
+              "ttsText": "My brother brushes his teeth before school.",
+              "options": ["brushes", "brush", "brushing"],
+              "correctIndex": 0,
+              "hintEs": "Con 'he / she / it' los verbos terminados en -sh añaden -es: brushes.",
+              "vocabIds": ["v_l2_brush_teeth"]
+            },
+            {
+              "id": "ex_l2_u1_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Ella se despierta a las siete en punto.",
+              "wordBank": ["She", "wakes", "up", "at", "seven", "o'clock", "wake"],
+              "correctSentence": "She wakes up at seven o'clock",
+              "hintEs": "Con 'she' añadimos -s al verbo: 'wakes up'.",
+              "vocabIds": ["v_l2_wake_up"]
+            },
+            {
+              "id": "ex_l2_u1_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee la mañana de Paula y responde",
+              "readingText": "On school days, Paula wakes up at 7:15. She gets dressed first and then she has toast and orange juice for breakfast. She never misses the school bus at 8:10.",
+              "questionEn": "What does Paula have for breakfast?",
+              "options": [
+                "Toast and orange juice",
+                "Cereal and hot chocolate",
+                "Fruit and yoghurt"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca la palabra 'breakfast' en la segunda frase.",
+              "vocabIds": ["v_l2_wake_up", "v_l2_get_dressed", "v_l2_breakfast"]
+            },
+            {
+              "id": "ex_l2_u1_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "I wake up early and have breakfast in the kitchen.",
+              "translationEs": "Me despierto temprano y desayuno en la cocina.",
+              "hintEs": "Pronuncia 'breakfast' como 'brek-fast'.",
+              "vocabIds": ["v_l2_wake_up", "v_l2_breakfast"]
+            }
+          ]
+        },
+        {
+          "id": "l2_u1_les2",
+          "order": 2,
+          "title": "After School & Frequency",
+          "titleEs": "Después del colegio y frecuencia",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_always",
+              "word": "always",
+              "translation": "siempre",
+              "exampleEn": "I always do my homework before dinner.",
+              "exampleEs": "Siempre hago mis deberes antes de cenar."
+            },
+            {
+              "id": "v_l2_usually",
+              "word": "usually",
+              "translation": "normalmente",
+              "exampleEn": "We usually play basketball on Tuesdays.",
+              "exampleEs": "Normalmente jugamos al baloncesto los martes."
+            },
+            {
+              "id": "v_l2_sometimes",
+              "word": "sometimes",
+              "translation": "a veces",
+              "exampleEn": "Sometimes I read comics in bed.",
+              "exampleEs": "A veces leo cómics en la cama."
+            },
+            {
+              "id": "v_l2_homework",
+              "word": "homework",
+              "translation": "deberes",
+              "exampleEn": "My homework is easy today.",
+              "exampleEs": "Mis deberes son fáciles hoy."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u1_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige qué hace Iván después de clase",
+              "ttsText": "After school, I usually do my homework and sometimes I play chess with my dad.",
+              "options": [
+                "Normalmente hace los deberes y a veces juega al ajedrez con su padre.",
+                "Siempre ve la tele y nunca hace los deberes.",
+                "Todos los días juega al fútbol con su hermana."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Usually' = normalmente; 'sometimes' = a veces.",
+              "vocabIds": ["v_l2_usually", "v_l2_homework", "v_l2_sometimes"]
+            },
+            {
+              "id": "ex_l2_u1_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja los adverbios de frecuencia",
+              "pairs": [
+                {"left": "always", "right": "siempre"},
+                {"left": "usually", "right": "normalmente"},
+                {"left": "sometimes", "right": "a veces"},
+                {"left": "never", "right": "nunca"}
+              ],
+              "hintEs": "Van de 100% (always) a 0% (never).",
+              "vocabIds": ["v_l2_always", "v_l2_usually", "v_l2_sometimes"]
+            },
+            {
+              "id": "ex_l2_u1_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la pregunta sobre rutinas",
+              "sentenceWithBlank": "___ you always do your homework in your room?",
+              "translationEs": "¿Siempre haces los deberes en tu habitación?",
+              "ttsText": "Do you always do your homework in your room?",
+              "options": ["Do", "Does", "Are"],
+              "correctIndex": 0,
+              "hintEs": "En Present Simple con 'you' preguntamos con 'Do you...?'.",
+              "vocabIds": ["v_l2_always", "v_l2_homework"]
+            },
+            {
+              "id": "ex_l2_u1_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Normalmente juego al fútbol los miércoles.",
+              "wordBank": ["I", "usually", "play", "football", "on", "Wednesdays", "in"],
+              "correctSentence": "I usually play football on Wednesdays",
+              "hintEs": "Con los días de la semana usamos 'on' (on Wednesdays).",
+              "vocabIds": ["v_l2_usually"]
+            },
+            {
+              "id": "ex_l2_u1_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee el horario de tarde de Zoe y responde",
+              "readingText": "Zoe has a busy week. On Mondays and Wednesdays she goes to swimming class. On Thursdays she usually plays the guitar. She always finishes her homework before six o'clock.",
+              "questionEn": "When does Zoe go to swimming class?",
+              "options": [
+                "On Mondays and Wednesdays",
+                "On Thursdays and Fridays",
+                "Every Saturday morning"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'swimming class' en la segunda frase.",
+              "vocabIds": ["v_l2_usually", "v_l2_always", "v_l2_homework"]
+            },
+            {
+              "id": "ex_l2_u1_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "I always do my homework before dinner.",
+              "translationEs": "Siempre hago mis deberes antes de cenar.",
+              "hintEs": "La 'h' de 'homework' suena suave, como una jota soplada.",
+              "vocabIds": ["v_l2_always", "v_l2_homework"]
+            }
+          ]
+        },
+        {
+          "id": "l2_u1_les3",
+          "order": 3,
+          "title": "What Is Happening Now?",
+          "titleEs": "¿Qué está pasando ahora?",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_right_now",
+              "word": "right now",
+              "translation": "ahora mismo",
+              "exampleEn": "I am listening to music right now.",
+              "exampleEs": "Estoy escuchando música ahora mismo."
+            },
+            {
+              "id": "v_l2_wearing",
+              "word": "wearing",
+              "translation": "llevando puesto",
+              "exampleEn": "He is wearing a yellow jacket.",
+              "exampleEs": "Él lleva puesta una chaqueta amarilla."
+            },
+            {
+              "id": "v_l2_laughing",
+              "word": "laughing",
+              "translation": "riendo",
+              "exampleEn": "The children are laughing at the joke.",
+              "exampleEs": "Los niños se están riendo del chiste."
+            },
+            {
+              "id": "v_l2_watching",
+              "word": "watching",
+              "translation": "mirando / viendo",
+              "exampleEn": "We are watching a nature documentary.",
+              "exampleEs": "Estamos viendo un documental de naturaleza."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u1_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha qué está pasando en este momento",
+              "ttsText": "Look! Dad is cooking dinner and my sister is wearing her funny chef hat.",
+              "options": [
+                "Papá está cocinando la cena y mi hermana lleva su gorro divertido de chef.",
+                "Papá está leyendo un libro y mi hermana está durmiendo.",
+                "Todos están jugando al baloncesto fuera."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Is cooking' = está cocinando; 'is wearing' = lleva puesto.",
+              "vocabIds": ["v_l2_wearing"]
+            },
+            {
+              "id": "ex_l2_u1_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las acciones en curso",
+              "pairs": [
+                {"left": "right now", "right": "ahora mismo"},
+                {"left": "wearing", "right": "llevando puesto"},
+                {"left": "laughing", "right": "riendo"},
+                {"left": "watching", "right": "viendo"}
+              ],
+              "hintEs": "En 'laughing', la 'gh' suena como una 'f'.",
+              "vocabIds": ["v_l2_right_now", "v_l2_wearing", "v_l2_laughing", "v_l2_watching"]
+            },
+            {
+              "id": "ex_l2_u1_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase en Present Continuous",
+              "sentenceWithBlank": "Listen! The birds ___ singing in the trees.",
+              "translationEs": "¡Escucha! Los pájaros están cantando en los árboles.",
+              "ttsText": "Listen! The birds are singing in the trees.",
+              "options": ["are", "is", "do"],
+              "correctIndex": 0,
+              "hintEs": "'The birds' es plural, así que usamos 'are singing'.",
+              "vocabIds": ["v_l2_right_now"]
+            },
+            {
+              "id": "ex_l2_u1_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Estamos viendo una película divertida ahora mismo.",
+              "wordBank": ["We", "are", "watching", "a", "funny", "film", "right", "now", "is"],
+              "correctSentence": "We are watching a funny film right now",
+              "hintEs": "Con 'We' usamos 'are' + verbo terminado en -ing.",
+              "vocabIds": ["v_l2_watching", "v_l2_right_now"]
+            },
+            {
+              "id": "ex_l2_u1_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee el mensaje en directo y responde",
+              "readingText": "Hi Mum! We are at the park right now. Tom is riding his scooter and Maya is laughing because a friendly dog is chasing her ball.",
+              "questionEn": "Why is Maya laughing?",
+              "options": [
+                "Because a friendly dog is chasing her ball",
+                "Because Tom is telling a joke",
+                "Because she is watching a cartoon"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca la palabra 'because' (porque) en el texto.",
+              "vocabIds": ["v_l2_right_now", "v_l2_laughing"]
+            },
+            {
+              "id": "ex_l2_u1_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "She is wearing a blue jacket right now.",
+              "translationEs": "Ella lleva puesta una chaqueta azul ahora mismo.",
+              "hintEs": "Pronuncia claramente 'wearing' y 'right now'.",
+              "vocabIds": ["v_l2_wearing", "v_l2_right_now"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2_u2",
+      "order": 2,
+      "title": "Food, Snacks & Likes",
+      "titleEs": "Comida, meriendas y gustos",
+      "icon": "food",
+      "lessons": [
+        {
+          "id": "l2_u2_les1",
+          "order": 1,
+          "title": "Healthy Lunchbox",
+          "titleEs": "Almuerzo saludable",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_sandwich",
+              "word": "sandwich",
+              "translation": "bocadillo / sándwich",
+              "exampleEn": "I have got a cheese sandwich for lunch.",
+              "exampleEs": "Tengo un sándwich de queso para almorzar."
+            },
+            {
+              "id": "v_l2_strawberries",
+              "word": "strawberries",
+              "translation": "fresas",
+              "exampleEn": "There are some strawberries in the bowl.",
+              "exampleEs": "Hay algunas fresas en el cuenco."
+            },
+            {
+              "id": "v_l2_delicious",
+              "word": "delicious",
+              "translation": "delicioso",
+              "exampleEn": "This homemade soup is delicious!",
+              "exampleEs": "¡Esta sopa casera está deliciosa!"
+            },
+            {
+              "id": "v_l2_thirsty",
+              "word": "thirsty",
+              "translation": "sediento / tener sed",
+              "exampleEn": "I am thirsty after football practice.",
+              "exampleEs": "Tengo sed después del entrenamiento de fútbol."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u2_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige qué hay en la fiambrera",
+              "ttsText": "In my lunchbox there is a tuna sandwich, some strawberries and a bottle of water.",
+              "options": [
+                "Un sándwich de atún, unas fresas y una botella de agua.",
+                "Una pizza pequeña y un zumo de manzana.",
+                "Un bocadillo de pollo y unas galletas."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Tuna sandwich' = sándwich de atún; 'strawberries' = fresas.",
+              "vocabIds": ["v_l2_sandwich", "v_l2_strawberries"]
+            },
+            {
+              "id": "ex_l2_u2_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja el vocabulario de comida",
+              "pairs": [
+                {"left": "sandwich", "right": "bocadillo"},
+                {"left": "strawberries", "right": "fresas"},
+                {"left": "delicious", "right": "delicioso"},
+                {"left": "thirsty", "right": "con sed"}
+              ],
+              "hintEs": "En inglés decimos 'I am thirsty' (tengo sed).",
+              "vocabIds": ["v_l2_sandwich", "v_l2_strawberries", "v_l2_delicious", "v_l2_thirsty"]
+            },
+            {
+              "id": "ex_l2_u2_1_3",
+              "type": "fill_blank",
+              "promptEs": "Elige 'some' o 'any' según la frase",
+              "sentenceWithBlank": "There are ___ fresh strawberries on the table.",
+              "translationEs": "Hay algunas fresas frescas en la mesa.",
+              "ttsText": "There are some fresh strawberries on the table.",
+              "options": ["some", "any", "a"],
+              "correctIndex": 0,
+              "hintEs": "En frases afirmativas con plural o incontables usamos 'some'.",
+              "vocabIds": ["v_l2_strawberries"]
+            },
+            {
+              "id": "ex_l2_u2_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Tengo sed y quiero un poco de agua.",
+              "wordBank": ["I", "am", "thirsty", "and", "I", "want", "some", "water", "any"],
+              "correctSentence": "I am thirsty and I want some water",
+              "hintEs": "Recuerda: 'I am thirsty' (no 'I have thirsty').",
+              "vocabIds": ["v_l2_thirsty"]
+            },
+            {
+              "id": "ex_l2_u2_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee el menú escolar y responde",
+              "readingText": "Friday School Menu: Main dish is vegetable pasta or grilled chicken. For dessert, you can choose strawberries or yoghurt. Remember to drink water if you are thirsty!",
+              "questionEn": "What can you choose for dessert?",
+              "options": [
+                "Strawberries or yoghurt",
+                "Chocolate cake or ice cream",
+                "A cheese sandwich"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca la palabra 'dessert' (postre).",
+              "vocabIds": ["v_l2_strawberries", "v_l2_thirsty"]
+            },
+            {
+              "id": "ex_l2_u2_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "This cheese sandwich is delicious.",
+              "translationEs": "Este sándwich de queso está delicioso.",
+              "hintEs": "'Delicious' se pronuncia parecido a 'di-li-shus'.",
+              "vocabIds": ["v_l2_sandwich", "v_l2_delicious"]
+            }
+          ]
+        },
+        {
+          "id": "l2_u2_les2",
+          "order": 2,
+          "title": "Ordering at a Café",
+          "titleEs": "Pedir en una cafetería",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_would_like",
+              "word": "I would like",
+              "translation": "Me gustaría / Quisiera",
+              "exampleEn": "I would like an orange juice, please.",
+              "exampleEs": "Quisiera un zumo de naranja, por favor."
+            },
+            {
+              "id": "v_l2_bill",
+              "word": "the bill",
+              "translation": "la cuenta",
+              "exampleEn": "Can we have the bill, please?",
+              "exampleEs": "¿Nos trae la cuenta, por favor?"
+            },
+            {
+              "id": "v_l2_waiter",
+              "word": "waiter",
+              "translation": "camarero",
+              "exampleEn": "The waiter brings our menus.",
+              "exampleEs": "El camarero trae nuestras cartas."
+            },
+            {
+              "id": "v_l2_hungry",
+              "word": "hungry",
+              "translation": "hambriento / tener hambre",
+              "exampleEn": "We are very hungry after our walk.",
+              "exampleEs": "Tenemos mucha hambre después del paseo."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u2_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha el pedido y elige qué quiere beber",
+              "ttsText": "Hello! I am very hungry. I would like a veggie pizza and a glass of lemonade, please.",
+              "options": [
+                "Un vaso de limonada.",
+                "Un chocolate caliente.",
+                "Un zumo de naranja."
+              ],
+              "correctIndex": 0,
+              "hintEs": "Escucha el final de la frase: 'a glass of lemonade'.",
+              "vocabIds": ["v_l2_hungry", "v_l2_would_like"]
+            },
+            {
+              "id": "ex_l2_u2_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las expresiones de restaurante",
+              "pairs": [
+                {"left": "I would like", "right": "Quisiera"},
+                {"left": "the bill", "right": "la cuenta"},
+                {"left": "waiter", "right": "camarero"},
+                {"left": "hungry", "right": "con hambre"}
+              ],
+              "hintEs": "'I would like' es la forma educada de pedir comida.",
+              "vocabIds": ["v_l2_would_like", "v_l2_bill", "v_l2_waiter", "v_l2_hungry"]
+            },
+            {
+              "id": "ex_l2_u2_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la pregunta en negativo/interrogativo",
+              "sentenceWithBlank": "Have you got ___ apple juice today?",
+              "translationEs": "¿Tenéis zumo de manzana hoy?",
+              "ttsText": "Have you got any apple juice today?",
+              "options": ["any", "some", "a"],
+              "correctIndex": 0,
+              "hintEs": "En preguntas sobre disponibilidad usamos habitualmente 'any'.",
+              "vocabIds": ["v_l2_waiter"]
+            },
+            {
+              "id": "ex_l2_u2_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Pide educadamente en inglés",
+              "translationEs": "Quisiera un zumo de naranja, por favor.",
+              "wordBank": ["I", "would", "like", "an", "orange", "juice", "please", "a"],
+              "correctSentence": "I would like an orange juice please",
+              "hintEs": "Antes de 'orange' (sonido vocal) usamos 'an'.",
+              "vocabIds": ["v_l2_would_like"]
+            },
+            {
+              "id": "ex_l2_u2_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee el diálogo y responde",
+              "readingText": "Waiter: Are you ready to order? Leo: Yes! I am really hungry. I would like chicken soup and bread, please. Waiter: Anything to drink? Leo: Just water, thank you.",
+              "questionEn": "What does Leo order to drink?",
+              "options": ["Water", "Lemonade", "Milk"],
+              "correctIndex": 0,
+              "hintEs": "Lee la última respuesta de Leo.",
+              "vocabIds": ["v_l2_waiter", "v_l2_hungry", "v_l2_would_like"]
+            },
+            {
+              "id": "ex_l2_u2_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "Can we have the bill, please?",
+              "translationEs": "¿Nos trae la cuenta, por favor?",
+              "hintEs": "Mantén un tono amable al decir 'please'.",
+              "vocabIds": ["v_l2_bill"]
+            }
+          ]
+        },
+        {
+          "id": "l2_u2_les3",
+          "order": 3,
+          "title": "Hobbies & Opinions",
+          "titleEs": "Aficiones y gustos",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_love_ing",
+              "word": "love + -ing",
+              "translation": "encantar hacer algo",
+              "exampleEn": "I love building LEGO castles.",
+              "exampleEs": "Me encanta construir castillos de LEGO."
+            },
+            {
+              "id": "v_l2_prefer",
+              "word": "prefer",
+              "translation": "preferir",
+              "exampleEn": "I prefer cycling to running.",
+              "exampleEs": "Prefiero montar en bici a correr."
+            },
+            {
+              "id": "v_l2_board_games",
+              "word": "board games",
+              "translation": "juegos de mesa",
+              "exampleEn": "We play board games on rainy afternoons.",
+              "exampleEs": "Jugamos a juegos de mesa las tardes de lluvia."
+            },
+            {
+              "id": "v_l2_exciting",
+              "word": "exciting",
+              "translation": "emocionante",
+              "exampleEn": "Skateboarding is really exciting!",
+              "exampleEs": "¡Hacer skate es realmente emocionante!"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u2_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha qué afición prefiere Bruno",
+              "ttsText": "I like video games, but I prefer playing board games with my friends because it is more fun.",
+              "options": [
+                "Prefiere jugar a juegos de mesa con sus amigos.",
+                "Prefiere jugar solo a videojuegos.",
+                "No le gustan los juegos de mesa."
+              ],
+              "correctIndex": 0,
+              "hintEs": "Escucha lo que viene después de 'I prefer'.",
+              "vocabIds": ["v_l2_prefer", "v_l2_board_games"]
+            },
+            {
+              "id": "ex_l2_u2_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las expresiones de gustos",
+              "pairs": [
+                {"left": "board games", "right": "juegos de mesa"},
+                {"left": "exciting", "right": "emocionante"},
+                {"left": "prefer", "right": "preferir"},
+                {"left": "boring", "right": "aburrido"}
+              ],
+              "hintEs": "'Exciting' (emocionante) es lo contrario de 'boring' (aburrido).",
+              "vocabIds": ["v_l2_board_games", "v_l2_exciting", "v_l2_prefer"]
+            },
+            {
+              "id": "ex_l2_u2_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa con la forma correcta después de 'love'",
+              "sentenceWithBlank": "My best friend loves ___ mystery stories.",
+              "translationEs": "A mi mejor amigo le encanta leer historias de misterio.",
+              "ttsText": "My best friend loves reading mystery stories.",
+              "options": ["reading", "read", "reads"],
+              "correctIndex": 0,
+              "hintEs": "Después de 'like / love / hate' el verbo suele llevar -ing: 'loves reading'.",
+              "vocabIds": ["v_l2_love_ing"]
+            },
+            {
+              "id": "ex_l2_u2_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Me encanta jugar a juegos de mesa.",
+              "wordBank": ["I", "love", "playing", "board", "games", "play"],
+              "correctSentence": "I love playing board games",
+              "hintEs": "Usa 'playing' después de 'love'.",
+              "vocabIds": ["v_l2_love_ing", "v_l2_board_games"]
+            },
+            {
+              "id": "ex_l2_u2_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee la encuesta de clase y responde",
+              "readingText": "Class Survey: Eight students love playing football, five prefer swimming and four love painting. Everyone thinks learning magic tricks is exciting!",
+              "questionEn": "How many students prefer swimming?",
+              "options": ["Five", "Eight", "Four"],
+              "correctIndex": 0,
+              "hintEs": "Busca 'prefer swimming' en la primera frase.",
+              "vocabIds": ["v_l2_prefer", "v_l2_exciting"]
+            },
+            {
+              "id": "ex_l2_u2_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "Playing board games is very exciting.",
+              "translationEs": "Jugar a juegos de mesa es muy emocionante.",
+              "hintEs": "Pronuncia 'exciting' como 'ik-sai-ting'.",
+              "vocabIds": ["v_l2_board_games", "v_l2_exciting"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l2_u3",
+      "order": 3,
+      "title": "Around My City",
+      "titleEs": "Por mi ciudad",
+      "icon": "city",
+      "lessons": [
+        {
+          "id": "l2_u3_les1",
+          "order": 1,
+          "title": "Places in Town",
+          "titleEs": "Lugares de la ciudad",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_library",
+              "word": "library",
+              "translation": "biblioteca",
+              "exampleEn": "I borrow comic books from the library.",
+              "exampleEs": "Cojo prestados cómics de la biblioteca."
+            },
+            {
+              "id": "v_l2_bakery",
+              "word": "bakery",
+              "translation": "panadería",
+              "exampleEn": "The bakery smells like warm bread.",
+              "exampleEs": "La panadería huele a pan caliente."
+            },
+            {
+              "id": "v_l2_museum",
+              "word": "museum",
+              "translation": "museo",
+              "exampleEn": "There are dinosaur bones in the museum.",
+              "exampleEs": "Hay huesos de dinosaurio en el museo."
+            },
+            {
+              "id": "v_l2_square",
+              "word": "square",
+              "translation": "plaza",
+              "exampleEn": "We meet our friends in the main square.",
+              "exampleEs": "Quedamos con nuestros amigos en la plaza mayor."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u3_1_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha y elige a dónde van",
+              "ttsText": "First we buy bread at the bakery, and then we visit the science museum.",
+              "options": [
+                "Primero a la panadería y luego al museo de ciencia.",
+                "Primero a la biblioteca y luego al parque.",
+                "Primero al cine y luego a la plaza."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Bakery' = panadería; 'museum' = museo.",
+              "vocabIds": ["v_l2_bakery", "v_l2_museum"]
+            },
+            {
+              "id": "ex_l2_u3_1_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja cada lugar de la ciudad",
+              "pairs": [
+                {"left": "library", "right": "biblioteca"},
+                {"left": "bakery", "right": "panadería"},
+                {"left": "museum", "right": "museo"},
+                {"left": "square", "right": "plaza"}
+              ],
+              "hintEs": "¡Ojo! 'Library' es biblioteca (librería es 'bookshop').",
+              "vocabIds": ["v_l2_library", "v_l2_bakery", "v_l2_museum", "v_l2_square"]
+            },
+            {
+              "id": "ex_l2_u3_1_3",
+              "type": "fill_blank",
+              "promptEs": "Elige el lugar correcto",
+              "sentenceWithBlank": "You can borrow free books at the ___.",
+              "translationEs": "Puedes coger libros prestados gratis en la biblioteca.",
+              "ttsText": "You can borrow free books at the library.",
+              "options": ["library", "bakery", "station"],
+              "correctIndex": 0,
+              "hintEs": "Donde se prestan libros gratis es la 'library'.",
+              "vocabIds": ["v_l2_library"]
+            },
+            {
+              "id": "ex_l2_u3_1_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "La panadería está enfrente de la plaza.",
+              "wordBank": ["The", "bakery", "is", "opposite", "the", "square", "are"],
+              "correctSentence": "The bakery is opposite the square",
+              "hintEs": "'Opposite' significa enfrente de.",
+              "vocabIds": ["v_l2_bakery", "v_l2_square"]
+            },
+            {
+              "id": "ex_l2_u3_1_5",
+              "type": "short_reading",
+              "promptEs": "Lee la guía del barrio y responde",
+              "readingText": "Welcome to Green Town! Our main square has a fountain and a famous bakery. Behind the square is a quiet library where kids can read and play chess.",
+              "questionEn": "Where is the quiet library?",
+              "options": [
+                "Behind the square",
+                "Inside the bakery",
+                "Next to the airport"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Lee la última frase: 'Behind the square is a quiet library'.",
+              "vocabIds": ["v_l2_square", "v_l2_bakery", "v_l2_library"]
+            },
+            {
+              "id": "ex_l2_u3_1_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "The science museum is near the main square.",
+              "translationEs": "El museo de ciencia está cerca de la plaza principal.",
+              "hintEs": "Pronuncia 'museum' como 'miu-zi-am'.",
+              "vocabIds": ["v_l2_museum", "v_l2_square"]
+            }
+          ]
+        },
+        {
+          "id": "l2_u3_les2",
+          "order": 2,
+          "title": "Asking for Directions",
+          "titleEs": "Pedir y dar direcciones",
+          "estimatedMinutes": 6,
+          "vocabulary": [
+            {
+              "id": "v_l2_go_straight",
+              "word": "go straight on",
+              "translation": "sigue todo recto",
+              "exampleEn": "Go straight on for two blocks.",
+              "exampleEs": "Sigue todo recto dos manzanas."
+            },
+            {
+              "id": "v_l2_turn_left",
+              "word": "turn left",
+              "translation": "gira a la izquierda",
+              "exampleEn": "Turn left at the traffic lights.",
+              "exampleEs": "Gira a la izquierda en el semáforo."
+            },
+            {
+              "id": "v_l2_turn_right",
+              "word": "turn right",
+              "translation": "gira a la derecha",
+              "exampleEn": "Turn right after the bridge.",
+              "exampleEs": "Gira a la derecha después del puente."
+            },
+            {
+              "id": "v_l2_corner",
+              "word": "on the corner",
+              "translation": "en la esquina",
+              "exampleEn": "The bookshop is on the corner.",
+              "exampleEs": "La librería está en la esquina."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u3_2_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha las indicaciones y elige la ruta correcta",
+              "ttsText": "Go straight on, then turn right at the park. The cinema is on the corner.",
+              "options": [
+                "Todo recto, gira a la derecha en el parque; el cine está en la esquina.",
+                "Gira a la izquierda en el parque; el cine está detrás del puente.",
+                "Cruza la plaza y sigue recto hasta el museo."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Straight on' = recto; 'turn right' = gira a la derecha; 'corner' = esquina.",
+              "vocabIds": ["v_l2_go_straight", "v_l2_turn_right", "v_l2_corner"]
+            },
+            {
+              "id": "ex_l2_u3_2_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja las indicaciones",
+              "pairs": [
+                {"left": "go straight on", "right": "sigue todo recto"},
+                {"left": "turn left", "right": "gira a la izquierda"},
+                {"left": "turn right", "right": "gira a la derecha"},
+                {"left": "on the corner", "right": "en la esquina"}
+              ],
+              "hintEs": "Piensa en un mapa al practicar izquierda ('left') y derecha ('right').",
+              "vocabIds": ["v_l2_go_straight", "v_l2_turn_left", "v_l2_turn_right", "v_l2_corner"]
+            },
+            {
+              "id": "ex_l2_u3_2_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la pregunta educada para orientarte",
+              "sentenceWithBlank": "Excuse me, ___ do I get to the train station?",
+              "translationEs": "Disculpe, ¿cómo llego a la estación de tren?",
+              "ttsText": "Excuse me, how do I get to the train station?",
+              "options": ["how", "who", "what"],
+              "correctIndex": 0,
+              "hintEs": "'How do I get to...?' significa '¿Cómo llego a...?'.",
+              "vocabIds": ["v_l2_go_straight"]
+            },
+            {
+              "id": "ex_l2_u3_2_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la indicación en inglés",
+              "translationEs": "Gira a la izquierda en la esquina.",
+              "wordBank": ["Turn", "left", "at", "the", "corner", "right"],
+              "correctSentence": "Turn left at the corner",
+              "hintEs": "Para dar una indicación empezamos directamente con el verbo: 'Turn left...'.",
+              "vocabIds": ["v_l2_turn_left", "v_l2_corner"]
+            },
+            {
+              "id": "ex_l2_u3_2_5",
+              "type": "short_reading",
+              "promptEs": "Lee las instrucciones del mapa y responde",
+              "readingText": "How to reach the Skate Park: Leave the school gate and go straight on for 200 metres. Turn left at the bakery. You will see the Skate Park on the corner.",
+              "questionEn": "Where do you turn left?",
+              "options": [
+                "At the bakery",
+                "At the museum",
+                "At the train station"
+              ],
+              "correctIndex": 0,
+              "hintEs": "Busca 'Turn left' en el texto.",
+              "vocabIds": ["v_l2_go_straight", "v_l2_turn_left", "v_l2_corner"]
+            },
+            {
+              "id": "ex_l2_u3_2_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la indicación",
+              "targetPhrase": "Go straight on and turn left at the corner.",
+              "translationEs": "Sigue todo recto y gira a la izquierda en la esquina.",
+              "hintEs": "'Straight' se pronuncia parecido a 'streit'.",
+              "vocabIds": ["v_l2_go_straight", "v_l2_turn_left", "v_l2_corner"]
+            }
+          ]
+        },
+        {
+          "id": "l2_u3_les3",
+          "order": 3,
+          "title": "Weather & Weekend Plans",
+          "titleEs": "El tiempo y el fin de semana",
+          "estimatedMinutes": 7,
+          "vocabulary": [
+            {
+              "id": "v_l2_windy",
+              "word": "windy",
+              "translation": "ventoso / hace viento",
+              "exampleEn": "It is windy today, great for flying a kite!",
+              "exampleEs": "Hoy hace viento, ¡genial para volar una cometa!"
+            },
+            {
+              "id": "v_l2_cloudy",
+              "word": "cloudy",
+              "translation": "nublado",
+              "exampleEn": "The sky is cloudy, so take a jacket.",
+              "exampleEs": "El cielo está nublado, así que lleva chaqueta."
+            },
+            {
+              "id": "v_l2_umbrella",
+              "word": "umbrella",
+              "translation": "paraguas",
+              "exampleEn": "Do not forget your umbrella because it is raining.",
+              "exampleEs": "No olvides tu paraguas porque está lloviendo."
+            },
+            {
+              "id": "v_l2_sunny",
+              "word": "sunny",
+              "translation": "soleado",
+              "exampleEn": "When it is sunny, we cycle near the river.",
+              "exampleEs": "Cuando hace sol, vamos en bici cerca del río."
+            }
+          ],
+          "exercises": [
+            {
+              "id": "ex_l2_u3_3_1",
+              "type": "listen_choose",
+              "promptEs": "Escucha el parte meteorológico y elige la opción correcta",
+              "ttsText": "This morning it is cloudy and windy, so take a jacket. In the afternoon it will be sunny.",
+              "options": [
+                "Por la mañana nublado y con viento; por la tarde soleado.",
+                "Todo el día lloviendo con tormenta.",
+                "Por la mañana nieve y por la tarde viento."
+              ],
+              "correctIndex": 0,
+              "hintEs": "'Cloudy' = nublado, 'windy' = con viento, 'sunny' = soleado.",
+              "vocabIds": ["v_l2_cloudy", "v_l2_windy", "v_l2_sunny"]
+            },
+            {
+              "id": "ex_l2_u3_3_2",
+              "type": "match_pairs",
+              "promptEs": "Empareja el tiempo atmosférico",
+              "pairs": [
+                {"left": "sunny", "right": "soleado"},
+                {"left": "cloudy", "right": "nublado"},
+                {"left": "windy", "right": "con viento"},
+                {"left": "umbrella", "right": "paraguas"}
+              ],
+              "hintEs": "Muchas palabras del tiempo acaban en -y: sun -> sunny, cloud -> cloudy, wind -> windy.",
+              "vocabIds": ["v_l2_sunny", "v_l2_cloudy", "v_l2_windy", "v_l2_umbrella"]
+            },
+            {
+              "id": "ex_l2_u3_3_3",
+              "type": "fill_blank",
+              "promptEs": "Completa la frase sobre el tiempo",
+              "sentenceWithBlank": "Take your ___ because it is raining outside.",
+              "translationEs": "Lleva tu paraguas porque está lloviendo fuera.",
+              "ttsText": "Take your umbrella because it is raining outside.",
+              "options": ["umbrella", "sunglasses", "skateboard"],
+              "correctIndex": 0,
+              "hintEs": "Cuando llueve ('raining') necesitamos un 'umbrella'.",
+              "vocabIds": ["v_l2_umbrella"]
+            },
+            {
+              "id": "ex_l2_u3_3_4",
+              "type": "sentence_builder",
+              "promptEs": "Construye la frase en inglés",
+              "translationEs": "Hoy hace sol y viento.",
+              "wordBank": ["It", "is", "sunny", "and", "windy", "today", "are"],
+              "correctSentence": "It is sunny and windy today",
+              "hintEs": "Para hablar del tiempo en inglés siempre usamos 'It is...'.",
+              "vocabIds": ["v_l2_sunny", "v_l2_windy"]
+            },
+            {
+              "id": "ex_l2_u3_3_5",
+              "type": "short_reading",
+              "promptEs": "Lee el plan de fin de semana y responde",
+              "readingText": "Saturday Forecast: Sunny and warm (22°C). Sunday Forecast: Rainy and windy. So our family is having a picnic in the park on Saturday and playing board games at home on Sunday.",
+              "questionEn": "When is the family having a picnic?",
+              "options": ["On Saturday", "On Sunday", "On Monday"],
+              "correctIndex": 0,
+              "hintEs": "Busca la palabra 'picnic' en la tercera frase.",
+              "vocabIds": ["v_l2_sunny", "v_l2_windy"]
+            },
+            {
+              "id": "ex_l2_u3_3_6",
+              "type": "speak_repeat",
+              "promptEs": "Escucha y pronuncia la frase",
+              "targetPhrase": "It is cloudy today, so take your umbrella.",
+              "translationEs": "Hoy está nublado, así que lleva tu paraguas.",
+              "hintEs": "Pronuncia 'umbrella' con el golpe de voz en 'bre'.",
+              "vocabIds": ["v_l2_cloudy", "v_l2_umbrella"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

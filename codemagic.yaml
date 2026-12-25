@@ -1,0 +1,50 @@
+workflows:
+  android-release:
+    name: LinguaQuest Martí - Android APK & AAB
+    max_build_duration: 30
+    instance_type: linux_x2
+    environment:
+      flutter: stable
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Static analysis
+        script: flutter analyze
+      - name: Run unit & integrity tests
+        script: flutter test
+      - name: Build Android APK (release)
+        script: flutter build apk --release
+      - name: Build Android App Bundle (release)
+        script: flutter build appbundle --release
+    artifacts:
+      - build/app/outputs/flutter-apk/*.apk
+      - build/app/outputs/bundle/**/*.aab
+
+  ios-release:
+    name: LinguaQuest Martí - iOS IPA (sin Mac)
+    max_build_duration: 45
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Static analysis
+        script: flutter analyze
+      - name: Run unit & integrity tests
+        script: flutter test
+      - name: Install CocoaPods
+        script: |
+          cd ios && pod install
+      - name: Build iOS (unsigned verification or signed IPA when Apple credentials are linked)
+        script: |
+          if [ -n "$CM_PROVISIONING_PROFILE" ]; then
+            flutter build ipa --release
+          else
+            flutter build ios --release --no-codesign
+          fi
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/iphoneos/*.app
